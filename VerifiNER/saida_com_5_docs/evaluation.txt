@@ -1,0 +1,121 @@
+whole_prediction: 5 = 5
+
+before_ver_TP: 4
+before_ver_FP: 1
+     ㄴbefore_ver_FP_spur: 1
+     ㄴbefore_ver_FP_label: 0
+     ㄴbefore_ver_FP_span: 0
+     ㄴbefore_ver_FP_both: 0
+
+whole_verification: 5 = 5
+
+ ㄴafter_ver_TP: 1
+ ㄴafter_ver_TN: 1
+ ㄴafter_ver_FN: 2
+ ㄴafter_ver_FP: 1
+
+     ㄴafter_ver_FP_spur: 0
+     ㄴafter_ver_FP_label: 0
+     ㄴafter_ver_FP_span: 1
+     ㄴafter_ver_FP_both: 0
+parsing_error: 0
+     ㄴTP2parse_error: 0
+     ㄴFP2parse_error: 0
+
+< prediction True (TP->) >
+before verification TP: 4 = 4
+
+TP->TP: 1 , 20.0
+TP->FN: 2 , 40.0
+TP->FP_spur: 0 , 0.0
+TP->FP_label: 0 , 0.0
+TP->FP_span: 1 , 20.0
+TP->FP_both: 0 , 0.0
+
+TP->FP: 1 , 20.0
+
+
+TP -> parsing error: 0 , 0.0
+
+TP -> False: 3 , 60.0
+
+
+before verification FP: 1 = 1
+FP_spur -> TN: 1 , 20.0
+FP_label -> TN: 0 , 0.0
+FP_span -> TN: 0 , 0.0
+FP_both -> TN: 0 , 0.0
+
+
+FP_spur -> TP: 0 , 0.0
+FP_label -> TP: 0 , 0.0
+FP_span -> TP: 0 , 0.0
+FP_both -> TP: 0 , 0.0
+
+
+FP->True: 1 , 20.0
+
+
+FP_spur -> FN: 0 , 0.0
+FP_label -> FN: 0 , 0.0
+FP_span -> FN: 0 , 0.0
+FP_both -> FN: 0 , 0.0
+FP -> FN: 0 , 0.0
+
+
+FP_spur -> FP_spur: 0 , 0.0
+FP_label -> FP_spur: 0 , 0.0
+FP_span -> FP_spur: 0 , 0.0
+FP_both -> FP_spur: 0 , 0.0
+FP -> SPUR: 0 , 0.0
+
+
+FP_spur -> FP_label: 0 , 0.0
+FP_label -> FP_label: 0 , 0.0
+FP_span -> FP_label: 0 , 0.0
+FP_both -> FP_label: 0 , 0.0
+FP -> LABEL: 0 , 0.0
+
+
+FP_spur -> FP_span: 0 , 0.0
+FP_label -> FP_span: 0 , 0.0
+FP_span -> FP_span: 0 , 0.0
+FP_both -> FP_span: 0 , 0.0
+FP -> SPAN: 0 , 0.0
+
+
+FP_spur -> FP_both: 0 , 0.0
+FP_label -> FP_both: 0 , 0.0
+FP_span -> FP_both: 0 , 0.0
+FP_both -> FP_both: 0 , 0.0
+FP -> BOTH: 0 , 0.0
+
+
+FP -> parsing error: 0 , 0.0
+
+FP -> False: 0 , 0.0
+
+
+parsing_error: 0 , 0.0
+
+
+Whole pred entity : 5
+
+
+before_ver_TP ratio: 4 , 80.0
+before_ver_FP ratio: 1 , 20.0
+before_ver_FN: 0
+
+before_ver_precision : 0.8
+before_ver_recall : 1.0
+before_ver_f1: 0.8888888888888888
+
+
+after_ver_T ratio: 2 , 0.4
+after_ver_F ratio: 3 , 0.6
+after_ver_precision: 0.5
+after_ver_recall: 0.3333333333333333
+after_ver_f1: 0.4
+
+
+

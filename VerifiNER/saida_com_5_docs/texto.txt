@@ -1,0 +1,178 @@
+(venv) jardel@ubuntu:~/VerifiNER$ bash scripts/verification.sh 
+before preprocess:
+{'str_words': ['Mycobacterium', 'tuberculosis', 'and', 'its', 'components', 'are', 'strong', 'signals', 'to', 'activate', 'monocytes', 'to', 'production', 'of', 'cytokines', '.'], 'tags': ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '7', '0', '0', '0', '9', '0'], 'pred_BIO': ['O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'B-cell_type', 'O', 'O', 'O', 'B-protein', 'O'], 'context': 'Mycobacterium tuberculosis and its components are strong signals to activate monocytes to production of cytokines .', 'doc_id': '9', 'gold_BIO': ['O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'B-cell_type', 'O', 'O', 'O', 'B-protein', 'O']}
+num_document: 20000
+
+ConNER
+after preprocess:
+{'type': 'TP+FP', 'id': '9-1', 'context': 'Mycobacterium tuberculosis and its components are strong signals to activate monocytes to production of cytokines .', 'true_entity': 'monocytes', 'true_label': 'cell_type', 'true_span': {'start': 10, 'end': 10}, 'pred_entity': 'monocytes', 'pred_label': 'cell_type', 'pred_span': {'start': 10, 'end': 10}, 'gold_BIO': ['O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'B-cell_type', 'O', 'O', 'O', 'B-protein', 'O'], 'pred_BIO': ['O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'B-cell_type', 'O', 'O', 'O', 'B-protein', 'O'], 'heu_list': {'monocytes': {'start': 10, 'end': 10}, 'activate monocytes': {'start': 9, 'end': 10}, 'monocytes to': {'start': 10, 'end': 11}, 'to activate monocytes': {'start': 8, 'end': 10}, 'activate monocytes to': {'start': 9, 'end': 11}, 'monocytes to production': {'start': 10, 'end': 12}, 'to activate monocytes to': {'start': 8, 'end': 11}, 'activate monocytes to production': {'start': 9, 'end': 12}, 'to activate monocytes to production': {'start': 8, 'end': 12}}, 'knowledge': {'monocytes': ['semantic_type', 'biological_process'], 'activate monocytes': {'search_entity': 'activate monocytes', 'search_results': {'d_t': [{'CUI': 'C493036', 'name': 'activate monocytes', 'definition': ['Synthetic definition for activate monocytes.'], 'semantic_type': ['anatomical_structure']}]}}, 'monocytes to': {'search_entity': 'monocytes to', 'search_results': {'d_t': [{'CUI': 'C321184', 'name': 'monocytes to', 'definition': ['Synthetic definition for monocytes to.'], 'semantic_type': ['bacterium']}]}}, 'to activate monocytes': {'search_entity': 'to activate monocytes', 'search_results': {'d_t': [{'CUI': 'C719442', 'name': 'to activate monocytes', 'definition': ['Synthetic definition for to activate monocytes.'], 'semantic_type': ['bacterium']}]}}, 'activate monocytes to': ['semantic_type', 'protein'], 'monocytes to production': {'search_entity': 'monocytes to production', 'search_results': {'d_t': [{'CUI': 'C419934', 'name': 'monocytes to production', 'definition': ['Synthetic definition for monocytes to production.'], 'semantic_type': ['gene']}]}}, 'to activate monocytes to': {'search_entity': 'to activate monocytes to', 'search_results': {'d_t': [{'CUI': 'C205919', 'name': 'to activate monocytes to', 'definition': ['Synthetic definition for to activate monocytes to.'], 'semantic_type': ['anatomical_structure']}]}}, 'activate monocytes to production': {'search_entity': 'activate monocytes to production', 'search_results': {'d_t': [{'CUI': 'C746454', 'name': 'activate monocytes to production', 'definition': ['Synthetic definition for activate monocytes to production.'], 'semantic_type': ['DNA']}]}}, 'to activate monocytes to production': {'search_entity': 'to activate monocytes to production', 'search_results': {'d_t': [{'CUI': 'C948039', 'name': 'to activate monocytes to production', 'definition': ['Synthetic definition for to activate monocytes to production.'], 'semantic_type': ['DNA']}]}}}}
+num_document: 19653
+
+whole entity: 40668
+TP+FP: 40626
+FN: 42
+/home/jardel/VerifiNER/src/chatgpt_async_generate.py:4: LangChainDeprecationWarning: Importing chat models from langchain is deprecated. Importing from langchain will no longer be supported as of langchain==0.2.0. Please import from langchain-community instead:
+
+`from langchain_community.chat_models import ChatOpenAI`.
+
+To install langchain-community run `pip install -U langchain-community`.
+  from langchain.chat_models import ChatOpenAI, openai
+/home/jardel/VerifiNER/src/chatgpt_async_generate.py:4: LangChainDeprecationWarning: Importing chat models from langchain is deprecated. Importing from langchain will no longer be supported as of langchain==0.2.0. Please import from langchain-community instead:
+
+`from langchain_community.chat_models import openai`.
+
+To install langchain-community run `pip install -U langchain-community`.
+  from langchain.chat_models import ChatOpenAI, openai
+/home/jardel/VerifiNER/src/chatgpt_async_generate.py:4: LangChainDeprecationWarning: Importing chat models from langchain is deprecated. Importing from langchain will no longer be supported as of langchain==0.2.0. Please import from langchain-community instead:
+
+`from langchain_community.chat_models import ChatOpenAI`.
+
+To install langchain-community run `pip install -U langchain-community`.
+  from langchain.chat_models import ChatOpenAI, openai
+Start STEP2..
+all instances 21
+verification input 21
+not searhcable instances: 0
+len(all_model_inputs): 21
+/home/jardel/VerifiNER/src/chatgpt_async_generate.py:310: LangChainDeprecationWarning: The class `ChatOpenAI` was deprecated in LangChain 0.0.10 and will be removed in 1.0. An updated version of the class exists in the :class:`~langchain-openai package and should be used instead. To use it run `pip install -U :class:`~langchain-openai` and import as `from :class:`~langchain_openai import ChatOpenAI``.
+  llm = ChatOpenAI(temperature=temperature, n=num_vote, model_name=model_name)
+  0%|                                                                                                                                                     | 0/21 [00:00<?, ?it/s]completion_tokens: 110
+prompt_tokens_cost: 0.001739
+completion_tokens_cost: 0.00022
+total_cost: 0.0019590000000000002
+  5%|██████▋                                                                                                                                      | 1/21 [00:01<00:39,  1.97s/it]completion_tokens: 107
+prompt_tokens_cost: 0.001752
+completion_tokens_cost: 0.000214
+total_cost: 0.003925
+ 10%|█████████████▍                                                                                                                               | 2/21 [00:02<00:17,  1.06it/s]completion_tokens: 115
+prompt_tokens_cost: 0.0017350000000000002
+completion_tokens_cost: 0.00023
+total_cost: 0.005889999999999999
+completion_tokens: 154
+prompt_tokens_cost: 0.001756
+completion_tokens_cost: 0.000308
+total_cost: 0.007954
+ 19%|██████████████████████████▊                                                                                                                  | 4/21 [00:02<00:06,  2.62it/s]completion_tokens: 116
+prompt_tokens_cost: 0.0017549999999999998
+completion_tokens_cost: 0.00023200000000000003
+total_cost: 0.009940999999999998
+completion_tokens: 144
+prompt_tokens_cost: 0.001756
+completion_tokens_cost: 0.000288
+total_cost: 0.011984999999999999
+ 29%|████████████████████████████████████████▎                                                                                                    | 6/21 [00:02<00:03,  4.24it/s]completion_tokens: 70
+prompt_tokens_cost: 0.001742
+completion_tokens_cost: 0.00014000000000000001
+total_cost: 0.013866999999999999
+completion_tokens: 113
+prompt_tokens_cost: 0.0017569999999999999
+completion_tokens_cost: 0.00022600000000000002
+total_cost: 0.01585
+ 38%|█████████████████████████████████████████████████████▋                                                                                       | 8/21 [00:02<00:02,  6.04it/s]completion_tokens: 112
+prompt_tokens_cost: 0.001761
+completion_tokens_cost: 0.000224
+total_cost: 0.017835
+completion_tokens: 97
+prompt_tokens_cost: 0.001738
+completion_tokens_cost: 0.000194
+total_cost: 0.019767
+completion_tokens: 114
+prompt_tokens_cost: 0.0017410000000000001
+completion_tokens_cost: 0.000228
+total_cost: 0.021736
+completion_tokens: 147
+prompt_tokens_cost: 0.0017649999999999999
+completion_tokens_cost: 0.000294
+total_cost: 0.023794999999999997
+ 57%|████████████████████████████████████████████████████████████████████████████████                                                            | 12/21 [00:02<00:00,  9.28it/s]completion_tokens: 150
+prompt_tokens_cost: 0.001738
+completion_tokens_cost: 0.0003
+total_cost: 0.025832999999999995
+completion_tokens: 153
+prompt_tokens_cost: 0.001752
+completion_tokens_cost: 0.000306
+total_cost: 0.027890999999999996
+completion_tokens: 167
+prompt_tokens_cost: 0.0017360000000000001
+completion_tokens_cost: 0.00033400000000000004
+total_cost: 0.029960999999999995
+ 71%|████████████████████████████████████████████████████████████████████████████████████████████████████                                        | 15/21 [00:02<00:00, 11.17it/s]completion_tokens: 186
+prompt_tokens_cost: 0.001756
+completion_tokens_cost: 0.000372
+total_cost: 0.03208899999999999
+completion_tokens: 161
+prompt_tokens_cost: 0.001752
+completion_tokens_cost: 0.000322
+total_cost: 0.03416299999999999
+completion_tokens: 149
+prompt_tokens_cost: 0.001732
+completion_tokens_cost: 0.000298
+total_cost: 0.03619299999999999
+ 86%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████                    | 18/21 [00:03<00:00, 14.06it/s]completion_tokens: 235
+prompt_tokens_cost: 0.001753
+completion_tokens_cost: 0.00047
+total_cost: 0.03841599999999999
+completion_tokens: 151
+prompt_tokens_cost: 0.001764
+completion_tokens_cost: 0.000302
+total_cost: 0.04048199999999999
+ 95%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▎      | 20/21 [00:03<00:00, 13.70it/s]completion_tokens: 222
+prompt_tokens_cost: 0.001759
+completion_tokens_cost: 0.000444
+total_cost: 0.04268499999999999
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:03<00:00,  6.42it/s]
+collected_predictions: 21
+group_keys_length: 5
+ent_level_instance: 5
+/home/jardel/VerifiNER/src/chatgpt_async_generate.py:4: LangChainDeprecationWarning: Importing chat models from langchain is deprecated. Importing from langchain will no longer be supported as of langchain==0.2.0. Please import from langchain-community instead:
+
+`from langchain_community.chat_models import ChatOpenAI`.
+
+To install langchain-community run `pip install -U langchain-community`.
+  from langchain.chat_models import ChatOpenAI, openai
+/home/jardel/VerifiNER/src/chatgpt_async_generate.py:4: LangChainDeprecationWarning: Importing chat models from langchain is deprecated. Importing from langchain will no longer be supported as of langchain==0.2.0. Please import from langchain-community instead:
+
+`from langchain_community.chat_models import openai`.
+
+To install langchain-community run `pip install -U langchain-community`.
+  from langchain.chat_models import ChatOpenAI, openai
+/home/jardel/VerifiNER/src/chatgpt_async_generate.py:4: LangChainDeprecationWarning: Importing chat models from langchain is deprecated. Importing from langchain will no longer be supported as of langchain==0.2.0. Please import from langchain-community instead:
+
+`from langchain_community.chat_models import ChatOpenAI`.
+
+To install langchain-community run `pip install -U langchain-community`.
+  from langchain.chat_models import ChatOpenAI, openai
+Start STEP3..[SelfConsistency]
+not_searchable -> none assign: 0
+step3input: 5
+whole instance: 5
+sampled_instance: 5
+len(all_model_inputs): 5
+num_vote: 10
+/home/jardel/VerifiNER/src/chatgpt_async_generate.py:310: LangChainDeprecationWarning: The class `ChatOpenAI` was deprecated in LangChain 0.0.10 and will be removed in 1.0. An updated version of the class exists in the :class:`~langchain-openai package and should be used instead. To use it run `pip install -U :class:`~langchain-openai` and import as `from :class:`~langchain_openai import ChatOpenAI``.
+  llm = ChatOpenAI(temperature=temperature, n=num_vote, model_name=model_name)
+  0%|                                                                                                                                                      | 0/5 [00:00<?, ?it/s]completion_tokens: 878
+prompt_tokens_cost: 0.003711
+completion_tokens_cost: 0.001756
+total_cost: 0.005467
+ 20%|████████████████████████████▍                                                                                                                 | 1/5 [00:03<00:14,  3.61s/it]completion_tokens: 1758
+prompt_tokens_cost: 0.003759
+completion_tokens_cost: 0.003516
+total_cost: 0.012742
+ 40%|████████████████████████████████████████████████████████▊                                                                                     | 2/5 [00:05<00:08,  2.71s/it]completion_tokens: 1714
+prompt_tokens_cost: 0.0037879999999999997
+completion_tokens_cost: 0.003428
+total_cost: 0.019958
+ 60%|█████████████████████████████████████████████████████████████████████████████████████▏                                                        | 3/5 [00:07<00:04,  2.10s/it]completion_tokens: 1608
+prompt_tokens_cost: 0.003754
+completion_tokens_cost: 0.003216
+total_cost: 0.026928
+ 80%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                            | 4/5 [00:12<00:03,  3.43s/it]completion_tokens: 1025
+prompt_tokens_cost: 0.0036720000000000004
+completion_tokens_cost: 0.0020499999999999997
+total_cost: 0.03265
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 5/5 [00:59<00:00, 11.83s/it]
+collected_predictions: 5
+collected_predictions_sorted(verify + none): 5
+
+

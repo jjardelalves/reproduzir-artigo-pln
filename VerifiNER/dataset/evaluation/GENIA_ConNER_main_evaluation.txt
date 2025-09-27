@@ -1,0 +1,122 @@
+whole_prediction: 475 = 475
+
+before_ver_TP: 357
+before_ver_FP: 118
+     ㄴbefore_ver_FP_spur: 39
+     ㄴbefore_ver_FP_label: 20
+     ㄴbefore_ver_FP_span: 50
+     ㄴbefore_ver_FP_both: 9
+
+whole_verification: 475 = 475
+
+ ㄴafter_ver_TP: 279
+ ㄴafter_ver_TN: 8
+ ㄴafter_ver_FN: 20
+ ㄴafter_ver_FP: 168
+
+     ㄴafter_ver_FP_spur: 31
+     ㄴafter_ver_FP_label: 9
+     ㄴafter_ver_FP_span: 104
+     ㄴafter_ver_FP_both: 24
+parsing_error: 0
+     ㄴTP2parse_error: 0
+     ㄴFP2parse_error: 0
+
+< prediction True (TP->) >
+before verification TP: 357 = 357
+
+TP->TP: 237 , 49.89473684210527
+TP->FN: 16 , 3.3684210526315788
+TP->FP_spur: 0 , 0.0
+TP->FP_label: 3 , 0.631578947368421
+TP->FP_span: 86 , 18.10526315789474
+TP->FP_both: 15 , 3.1578947368421053
+
+TP->FP: 104 , 21.894736842105264
+
+
+TP -> parsing error: 0 , 0.0
+
+TP -> False: 120 , 25.263157894736842
+
+
+before verification FP: 118 = 118
+FP_spur -> TN: 8 , 1.6842105263157894
+FP_label -> TN: 0 , 0.0
+FP_span -> TN: 0 , 0.0
+FP_both -> TN: 0 , 0.0
+
+
+FP_spur -> TP: 0 , 0.0
+FP_label -> TP: 11 , 2.3157894736842106
+FP_span -> TP: 27 , 5.684210526315789
+FP_both -> TP: 4 , 0.8421052631578947
+
+
+FP->True: 50 , 10.526315789473683
+
+
+FP_spur -> FN: 0 , 0.0
+FP_label -> FN: 0 , 0.0
+FP_span -> FN: 3 , 0.631578947368421
+FP_both -> FN: 1 , 0.21052631578947367
+FP -> FN: 4 , 0.8421052631578947
+
+
+FP_spur -> FP_spur: 31 , 6.526315789473684
+FP_label -> FP_spur: 0 , 0.0
+FP_span -> FP_spur: 0 , 0.0
+FP_both -> FP_spur: 0 , 0.0
+FP -> SPUR: 31 , 6.526315789473684
+
+
+FP_spur -> FP_label: 0 , 0.0
+FP_label -> FP_label: 6 , 1.263157894736842
+FP_span -> FP_label: 0 , 0.0
+FP_both -> FP_label: 0 , 0.0
+FP -> LABEL: 6 , 1.263157894736842
+
+
+FP_spur -> FP_span: 0 , 0.0
+FP_label -> FP_span: 2 , 0.42105263157894735
+FP_span -> FP_span: 15 , 3.1578947368421053
+FP_both -> FP_span: 1 , 0.21052631578947367
+FP -> SPAN: 18 , 3.7894736842105265
+
+
+FP_spur -> FP_both: 0 , 0.0
+FP_label -> FP_both: 1 , 0.21052631578947367
+FP_span -> FP_both: 5 , 1.0526315789473684
+FP_both -> FP_both: 3 , 0.631578947368421
+FP -> BOTH: 9 , 1.8947368421052633
+
+
+FP -> parsing error: 0 , 0.0
+
+FP -> False: 68 , 14.315789473684209
+
+
+parsing_error: 0 , 0.0
+
+
+Whole pred entity : 475
+
+
+before_ver_TP ratio: 357 , 75.1578947368421
+before_ver_FP ratio: 118 , 24.842105263157897
+before_ver_FN: 11
+
+before_ver_precision : 0.751578947368421
+before_ver_recall : 0.970108695652174
+before_ver_f1: 0.8469750889679715
+
+
+after_ver_T ratio: 287 , 0.6042105263157894
+after_ver_F ratio: 188 , 0.3957894736842105
+
+after_ver_precision: 0.6241610738255033
+after_ver_recall: 0.9
+after_ver_f1: 0.7371202113606341
+
+
+

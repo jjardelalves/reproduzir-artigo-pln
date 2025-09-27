@@ -1,0 +1,1872 @@
+
+<<0th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('estrogen receptor', 'protein')
+
+     * before_verification_prediction: ('estrogen receptor', 'protein')
+
+     * verification result: ['receptor', 'protein']
+
+     ㄴindex: 34-1
+
+     ㄴcontext: PROBLEM : The clinical significance of the differential expression of estrogen receptor ( ER ) in human monocytes was evaluated .
+     ㄴcand_list: ['estrogen', 'estrogen receptor', 'receptor']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptor
+             ㄴknowledge: The semantic type of receptor is protein. 
+             ㄴcand_exp_pair: ['receptor', 'Based on the given knowledge, the semantic type of receptor is \'protein\'. Proteins are large molecules that perform various functions in the body, including acting as receptors for hormones and other signaling molecules. In the given context, the entity "receptor" is specifically mentioned in relation to the differential expression of estrogen receptor (ER) in human monocytes. Estrogen receptors are known to be proteins that play a crucial role in mediating the effects of estrogen in various cell types, including monocytes. Therefore, considering the semantic type of receptor as protein and its role in mediating cellular responses to hormones, the class of the entity "receptor" is protein.']
+
+
+<<1th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('PR', 'protein')
+
+     * before_verification_prediction: ('PR antibody', 'protein')
+
+     * verification result: ['antibody', 'protein']
+
+     ㄴindex: 52-2
+
+     ㄴcontext: In 5 cases there was a divergent reaction with ER and PR antibody .
+     ㄴcand_list: ['PR', 'antibody']
+            ㄴ**1th candidate**
+             ㄴcandidate: antibody
+             ㄴknowledge: The semantic type of antibody is protein. 
+             ㄴcand_exp_pair: ['antibody', "Based on the given knowledge, the semantic type of antibody is 'protein'. Antibodies, also known as immunoglobulins, are large Y-shaped proteins produced by the immune system to identify and neutralize foreign objects such as bacteria and viruses. In the given context, the entity 'antibody' is mentioned in relation to its reaction with ER and PR. ER and PR are hormone receptors, and the reaction with antibodies likely refers to the binding or recognition of these receptors by specific antibodies. Therefore, considering the semantic type of antibody as a protein and its role in immune response, the class of the entity 'antibody' is protein."]
+
+
+<<2th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('I kappa B alpha', 'protein')
+
+     * before_verification_prediction: ('I kappa B alpha', 'protein')
+
+     * verification result: ['alpha', 'protein']
+
+     ㄴindex: 57-2
+
+     ㄴcontext: In MDMs , an upregulation of I kappa B alpha synthesis as well as the appearance of a novel M ( r ) 40 , 000 form of I kappa B alpha were also observed .
+     ㄴcand_list: ['I kappa B', 'I kappa B alpha', 'B', 'alpha']
+            ㄴ**1th candidate**
+             ㄴcandidate: alpha
+             ㄴknowledge: The semantic type of alpha is protein. 
+             ㄴcand_exp_pair: ['alpha', 'Based on the given knowledge, the semantic type of alpha is \'protein\'. Proteins are large molecules that perform various functions in the body. In the given context, "I kappa B alpha" is mentioned in relation to its synthesis and the appearance of a novel form. "I kappa B alpha" is a known protein that plays a crucial role in the regulation of the NF-kappa B signaling pathway, which is involved in the immune response and inflammation. Therefore, considering the semantic type of alpha as protein and its association with the NF-kappa B signaling pathway, the class of the entity alpha is protein.']
+
+
+<<3th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('I kappa B alpha', 'protein')
+
+     * before_verification_prediction: ('I kappa B alpha', 'protein')
+
+     * verification result: ['alpha', 'protein']
+
+     ㄴindex: 57-3
+
+     ㄴcontext: In MDMs , an upregulation of I kappa B alpha synthesis as well as the appearance of a novel M ( r ) 40 , 000 form of I kappa B alpha were also observed .
+     ㄴcand_list: ['I kappa B', 'I kappa B alpha', 'B', 'alpha']
+            ㄴ**1th candidate**
+             ㄴcandidate: alpha
+             ㄴknowledge: The semantic type of alpha is protein. 
+             ㄴcand_exp_pair: ['alpha', 'Based on the given knowledge, the semantic type of alpha is \'protein\'. Proteins are large molecules that perform various functions in the body. In the given context, "I kappa B alpha" is mentioned in relation to its synthesis and the appearance of a novel form. "I kappa B alpha" is a known protein that plays a crucial role in the regulation of the NF-kappa B signaling pathway, which is involved in the immune response and inflammation. Therefore, considering the semantic type of alpha as protein and its association with the NF-kappa B signaling pathway, the class of the entity alpha is protein.']
+
+
+<<4th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('human immunodeficiency virus type 1 ( HIV-1 ) enhancer', 'DNA')
+
+     * before_verification_prediction: ('human immunodeficiency virus type 1 ( HIV-1 ) enhancer', 'DNA')
+
+     * verification result: ['enhancer', 'DNA']
+
+     ㄴindex: 72-2
+
+     ㄴcontext: This work aimed to ascertain the role of kappaB-responsive elements of the human immunodeficiency virus type 1 ( HIV-1 ) enhancer not only in early initiation but also in long-term maintenance of proviral transcription in cells of the monocytic lineage .
+     ㄴcand_list: ['human', 'human immunodeficiency virus', 'virus', 'human immunodeficiency virus type 1', 'HIV-1', 'enhancer']
+            ㄴ**1th candidate**
+             ㄴcandidate: enhancer
+             ㄴknowledge: The semantic type of enhancer is DNA. 
+             ㄴcand_exp_pair: ['enhancer', 'Based on the given knowledge, the semantic type of enhancer is DNA. Enhancers are regulatory DNA sequences that play a crucial role in controlling gene expression. They are involved in the activation of transcription and can influence the initiation and maintenance of gene expression. In the given context, the entity "enhancer" is specifically mentioned in relation to the human immunodeficiency virus type 1 (HIV-1) enhancer, which is a DNA sequence involved in the regulation of viral gene expression. Therefore, based on the semantic type information and the context, the class of the entity enhancer is DNA.']
+
+
+<<5th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('Soluble tumor necrosis factor receptors', 'protein')
+
+     * before_verification_prediction: ('tumor necrosis factor receptors', 'protein')
+
+     * verification result: ['receptors', 'protein']
+
+     ㄴindex: 74-1
+
+     ㄴcontext: Soluble tumor necrosis factor receptors inhibit phorbol myristate acetate and cytokine-induced HIV-1 expression chronically infected U1 cells .
+     ㄴcand_list: ['tumor', 'tumor necrosis factor', 'necrosis', 'Soluble tumor necrosis factor receptors', 'receptors']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptors
+             ㄴknowledge: The semantic type of receptors is protein. 
+             ㄴcand_exp_pair: ['receptors', 'Based on the given knowledge, the semantic type of receptors is \'protein\'. Proteins are large molecules that perform various functions in the body, including acting as receptors for hormones, signaling molecules, and other ligands. In the context of the paragraph, the term "receptors" is mentioned in relation to "soluble tumor necrosis factor receptors," which are known to be proteins that can inhibit certain cellular processes. Therefore, based on the semantic type information and the context, the class of the entity "receptors" is protein.']
+
+
+<<6th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('Oct-2 expression vector', 'DNA')
+
+     * before_verification_prediction: ('Oct-2 expression vector', 'DNA')
+
+     * verification result: ['expression vector', 'DNA']
+
+     ㄴindex: 80-2
+
+     ㄴcontext: Despite this lower affinity , a trimer of the BAT box sequence was as efficiently transactivated by an Oct-2 expression vector as was a trimer of the octamer sequence in HeLa cells .
+     ㄴcand_list: ['Oct-2', 'Oct-2 expression vector', 'expression vector']
+            ㄴ**1th candidate**
+             ㄴcandidate: expression vector
+             ㄴknowledge: The semantic type of expression vector is DNA. 
+             ㄴcand_exp_pair: ['expression vector', 'Based on the given knowledge that the semantic type of expression vector is DNA, an expression vector is a type of DNA construct used to introduce specific genes into a target cell. It is commonly used in molecular biology and biotechnology for gene expression studies and protein production. Therefore, the class of the entity "expression vector" is DNA.']
+
+
+<<7th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('HeLa cells', 'cell_line')
+
+     * before_verification_prediction: ('HeLa cells', 'cell_line')
+
+     * verification result: ['HeLa', 'cell_line']
+
+     ㄴindex: 80-4
+
+     ㄴcontext: Despite this lower affinity , a trimer of the BAT box sequence was as efficiently transactivated by an Oct-2 expression vector as was a trimer of the octamer sequence in HeLa cells .
+     ㄴcand_list: ['HeLa cells', 'cells', 'HeLa']
+            ㄴ**1th candidate**
+             ㄴcandidate: HeLa
+             ㄴknowledge: The semantic type of HeLa is cell_line. 
+             ㄴcand_exp_pair: ['HeLa', "Based on the given knowledge, the semantic type of HeLa is 'cell_line'. Cell lines are immortalized cells that are commonly used in research as model systems for studying various biological processes. HeLa cells, in particular, are a well-known and widely used cell line derived from cervical cancer cells. In the given context, HeLa cells are mentioned as a model system for transactivation experiments involving the Oct-2 expression vector. This aligns with the typical use of HeLa cells in molecular and cellular biology research.\n\nTherefore, the class of the entity HeLa is cell_line."]
+
+
+<<8th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('hepatic GR', 'protein')
+
+     * before_verification_prediction: ('hepatic GR', 'protein')
+
+     * verification result: ['GR', 'protein']
+
+     ㄴindex: 90-1
+
+     ㄴcontext: For rats exposed to a natural environmental photic cycle or a 12L : 12D artificial light regime , peak values of hepatic GR were detected between 23 : 00 and 02 : 00 h .
+     ㄴcand_list: ['hepatic GR', 'GR']
+            ㄴ**1th candidate**
+             ㄴcandidate: GR
+             ㄴknowledge: The semantic type of GR is protein. 
+             ㄴcand_exp_pair: ['GR', 'Based on the given knowledge that the semantic type of GR is protein, we can determine the class of the entity GR as protein. Proteins are large molecules that perform various functions in the body, and GR is specifically classified as a protein. Therefore, the class of the entity GR is protein.']
+
+
+<<9th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('T cell receptor', 'protein')
+
+     * before_verification_prediction: ('T cell receptor', 'protein')
+
+     * verification result: ['receptor', 'protein']
+
+     ㄴindex: 101-1
+
+     ㄴcontext: Engagement of the T cell receptor for antigen activates phospholipase C resulting in an increase in intracellular free calcium concentration ( [ Ca2+ ] i ) and activation of protein kinase C ( PKC ) .
+     ㄴcand_list: ['T cell', 'T cell receptor', 'cell', 'receptor']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptor
+             ㄴknowledge: The semantic type of receptor is protein. 
+             ㄴcand_exp_pair: ['receptor', 'Based on the given knowledge, the semantic type of the entity "receptor" is protein. Proteins are large molecules that perform various functions in the body, including acting as receptors for signaling molecules. In the context of the paragraph, the entity "receptor" is specifically mentioned in relation to the T cell receptor for antigen, which is a protein receptor that plays a crucial role in T cell activation. Therefore, considering the semantic type of "receptor" as protein and its role as a signaling molecule receptor, the class of the entity "receptor" is protein.']
+
+
+<<10th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('phospholipase C', 'protein')
+
+     * before_verification_prediction: ('phospholipase C', 'protein')
+
+     * verification result: ['C', 'protein']
+
+     ㄴindex: 101-2
+
+     ㄴcontext: Engagement of the T cell receptor for antigen activates phospholipase C resulting in an increase in intracellular free calcium concentration ( [ Ca2+ ] i ) and activation of protein kinase C ( PKC ) .
+     ㄴcand_list: ['phospholipase C', 'C']
+            ㄴ**1th candidate**
+             ㄴcandidate: C
+             ㄴknowledge: The semantic type of C is protein. 
+             ㄴcand_exp_pair: ['C', 'Based on the given knowledge, the semantic type of C is protein. Proteins are large molecules that perform various functions in the body, including acting as enzymes and signaling molecules. In the given context, C is mentioned in relation to the activation of protein kinase C (PKC), indicating its role in cellular signaling pathways. Since the semantic type of C is protein and it is involved in cellular signaling, the class of the entity C is protein.']
+
+
+<<11th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('protein kinase C', 'protein')
+
+     * before_verification_prediction: ('protein kinase C', 'protein')
+
+     * verification result: ['C', 'protein']
+
+     ㄴindex: 101-3
+
+     ㄴcontext: Engagement of the T cell receptor for antigen activates phospholipase C resulting in an increase in intracellular free calcium concentration ( [ Ca2+ ] i ) and activation of protein kinase C ( PKC ) .
+     ㄴcand_list: ['protein', 'protein kinase', 'protein kinase C', 'kinase', 'kinase C', 'C']
+            ㄴ**1th candidate**
+             ㄴcandidate: C
+             ㄴknowledge: The semantic type of C is protein. 
+             ㄴcand_exp_pair: ['C', "Based on the given knowledge that the semantic type of C is protein, we can determine the class of the entity 'C' as protein. Proteins are large molecules that perform various functions in the body, including acting as enzymes and signaling molecules. In the given context, the entity 'C' is mentioned in relation to the activation of protein kinase C (PKC), indicating its role as a protein involved in cellular signaling pathways. Therefore, the class of the entity 'C' is protein."]
+
+
+<<12th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('T-cell receptor', 'protein')
+
+     * before_verification_prediction: ('T-cell receptor', 'protein')
+
+     * verification result: ['receptor', 'protein']
+
+     ㄴindex: 103-3
+
+     ㄴcontext: It also bound to the purine-rich CD3R element from the human immunodeficiency virus type 2 long terminal repeat , which is required for inducible virus expression in response to signalling through the T-cell receptor .
+     ㄴcand_list: ['T-cell', 'T-cell receptor', 'receptor']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptor
+             ㄴknowledge: The semantic type of receptor is protein. 
+             ㄴcand_exp_pair: ['receptor', "Based on the given knowledge, the semantic type of the entity 'receptor' is protein. Proteins are large molecules that perform various functions in the body, including acting as receptors for signaling molecules. In the given context, the entity 'receptor' is specifically mentioned in relation to binding to the purine-rich CD3R element from the human immunodeficiency virus type 2 long terminal repeat, which is required for inducible virus expression in response to signaling through the T-cell receptor. This indicates that the entity 'receptor' is a protein that plays a role in signaling processes. Therefore, the class of the entity 'receptor' is protein."]
+
+
+<<13th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('tumor necrosis factor alpha', 'protein')
+
+     * before_verification_prediction: ('tumor necrosis factor alpha', 'protein')
+
+     * verification result: ['alpha', 'protein']
+
+     ㄴindex: 108-2
+
+     ㄴcontext: These observations can be linked with the inhibition of NF-kappa B activation when uninfected monocytes are induced by either tumor necrosis factor alpha ( TNF-alpha ) phorbol 12-myristate 13-acetate ( PMA ) or lipopolysaccharide ( LPS ) .
+     ㄴcand_list: ['tumor', 'tumor necrosis factor', 'necrosis', 'tumor necrosis factor alpha', 'alpha']
+            ㄴ**1th candidate**
+             ㄴcandidate: alpha
+             ㄴknowledge: The semantic type of alpha is protein. 
+             ㄴcand_exp_pair: ['alpha', 'Based on the given knowledge, the semantic type of alpha is \'protein\'. Proteins are large molecules that perform various functions in the body. In this case, the term "alpha" is mentioned in the context of tumor necrosis factor alpha (TNF-alpha), which is a protein involved in inflammatory responses. Therefore, the class of the entity "alpha" is protein.']
+
+
+<<14th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('interleukin-2 ( IL-2 ) promoter', 'DNA')
+
+     * before_verification_prediction: ('interleukin-2 ( IL-2 ) promoter', 'DNA')
+
+     * verification result: ['promoter', 'DNA']
+
+     ㄴindex: 119-1
+
+     ㄴcontext: The interleukin-2 ( IL-2 ) promoter consists of several independent T cell receptor ( TcR ) responsive elements .
+     ㄴcand_list: ['interleukin-2', 'IL-2', 'interleukin-2 ( IL-2 ) promoter', 'promoter']
+            ㄴ**1th candidate**
+             ㄴcandidate: promoter
+             ㄴknowledge: The semantic type of promoter is DNA. 
+             ㄴcand_exp_pair: ['promoter', 'Based on the given knowledge, the semantic type of promoter is DNA. In molecular biology, a promoter is a region of DNA that initiates the transcription of a particular gene. It plays a crucial role in gene expression by providing a binding site for RNA polymerase and transcription factors. Since promoters are specific DNA sequences involved in gene regulation, the class of the entity "promoter" is DNA.']
+
+
+<<15th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('p38 MAPK', 'protein')
+
+     * before_verification_prediction: ('p38 MAPK', 'protein')
+
+     * verification result: ['MAPK', 'protein']
+
+     ㄴindex: 120-1
+
+     ㄴcontext: Our findings demonstrate that p38 MAPK 1 ) plays an important role in signal integration during costimulation of primary mouse T cells , 2 ) may be involved in the induction of c-Jun activation and augmentation of AP-1 transcriptional activity , and 3 ) regulates whether T cells enter a state of functional unresponsiveness .
+     ㄴcand_list: ['p38', 'p38 MAPK', 'MAPK']
+            ㄴ**1th candidate**
+             ㄴcandidate: MAPK
+             ㄴknowledge: The semantic type of MAPK is protein. 
+             ㄴcand_exp_pair: ['MAPK', "Based on the given knowledge, the semantic type of MAPK is 'protein'. Proteins are large molecules that perform various functions in the body, including acting as signaling molecules and regulators of cellular processes. In the given context, MAPK is mentioned in relation to playing an important role in signal integration during costimulation of T cells, being involved in the induction of c-Jun activation and augmentation of AP-1 transcriptional activity, and regulating the functional responsiveness of T cells. These functions align with the role of proteins as signaling molecules and regulators of cellular processes. Therefore, the class of the entity MAPK is protein."]
+
+
+<<16th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('CBF beta', 'protein')
+
+     * before_verification_prediction: ('CBF beta', 'protein')
+
+     * verification result: ['beta', 'protein']
+
+     ㄴindex: 122-1
+
+     ㄴcontext: Transcriptional activation by CBF beta required binding to the CBF alpha subunit , as a form of CBF beta that lacked binding ability , CBF beta-148 , failed to increase activity .
+     ㄴcand_list: ['CBF', 'CBF beta', 'beta']
+            ㄴ**1th candidate**
+             ㄴcandidate: beta
+             ㄴknowledge: The semantic type of beta is protein. 
+             ㄴcand_exp_pair: ['beta', "Based on the given knowledge, the semantic type of beta is 'protein'. Proteins are large molecules that perform various functions in the body, including acting as subunits or binding partners for other proteins. In the given context, beta is mentioned in relation to its binding ability to the CBF alpha subunit. This indicates that beta is a protein subunit that requires binding to the CBF alpha subunit for transcriptional activation. Therefore, the class of the entity beta is protein."]
+
+
+<<17th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('CBF alpha subunit', 'protein')
+
+     * before_verification_prediction: ('CBF alpha subunit', 'protein')
+
+     * verification result: ['alpha subunit', 'protein']
+
+     ㄴindex: 122-2
+
+     ㄴcontext: Transcriptional activation by CBF beta required binding to the CBF alpha subunit , as a form of CBF beta that lacked binding ability , CBF beta-148 , failed to increase activity .
+     ㄴcand_list: ['CBF alpha', 'CBF', 'CBF alpha subunit', 'alpha', 'alpha subunit']
+            ㄴ**1th candidate**
+             ㄴcandidate: alpha subunit
+             ㄴknowledge: The semantic type of alpha subunit is protein. 
+             ㄴcand_exp_pair: ['alpha subunit', "Based on the given knowledge, the semantic type of alpha subunit is 'protein'. Proteins are large molecules that perform various functions in the body, including forming subunits of larger protein complexes and participating in various cellular processes. In the given context, the alpha subunit is mentioned in relation to its binding to the CBF beta, indicating its role as a component of a protein complex. Therefore, considering the semantic type information and the context, the class of the entity alpha subunit is protein."]
+
+
+<<18th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('CBF beta', 'protein')
+
+     * before_verification_prediction: ('CBF beta', 'protein')
+
+     * verification result: ['beta', 'protein']
+
+     ㄴindex: 122-3
+
+     ㄴcontext: Transcriptional activation by CBF beta required binding to the CBF alpha subunit , as a form of CBF beta that lacked binding ability , CBF beta-148 , failed to increase activity .
+     ㄴcand_list: ['CBF', 'CBF beta', 'beta']
+            ㄴ**1th candidate**
+             ㄴcandidate: beta
+             ㄴknowledge: The semantic type of beta is protein. 
+             ㄴcand_exp_pair: ['beta', "Based on the given knowledge, the semantic type of beta is 'protein'. Proteins are large molecules that perform various functions in the body, including acting as subunits or components of larger protein complexes. In the given context, beta is mentioned in relation to CBF beta, which is described as a subunit that requires binding to the CBF alpha subunit for transcriptional activation. This indicates that beta is a component of the CBF beta subunit, which aligns with its classification as a protein. Therefore, the class of the entity beta is protein."]
+
+
+<<19th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('pigeon cytochrome c', 'protein')
+
+     * before_verification_prediction: ('pigeon cytochrome c', 'protein')
+
+     * verification result: ['c', 'protein']
+
+     ㄴindex: 134-2
+
+     ㄴcontext: In a T-cell clone specific for pigeon cytochrome c in the context of I-Ek , Oct-2 was induced by antigen stimulation , with the increase in Oct-2 protein seen first at 3 h after activation and continuing for at least 24 h .
+     ㄴcand_list: ['cytochrome', 'pigeon cytochrome c', 'c']
+            ㄴ**1th candidate**
+             ㄴcandidate: c
+             ㄴknowledge: The semantic type of c is protein. 
+             ㄴcand_exp_pair: ['c', "Based on the given knowledge that the semantic type of 'c' is protein, we can determine the class of the entity 'c' as protein. Proteins are large molecules that perform various functions in the body, including acting as structural components and regulators of cellular processes. In the given context, 'c' is mentioned in relation to the protein Oct-2, indicating its role as a protein component. Therefore, the class of the entity 'c' is protein."]
+
+
+<<20th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('THP-1 cells', 'cell_line')
+
+     * before_verification_prediction: ('THP-1 cells', 'cell_line')
+
+     * verification result: ['THP-1', 'cell_line']
+
+     ㄴindex: 136-1
+
+     ㄴcontext: LPS activation of THP-1 cells resulted in phosphorylation of MAD3 ( an I kappa B -like protein ) , a rapid increase in MAD3 mRNA , and an increase in MAD3 protein by 2 h .
+     ㄴcand_list: ['THP-1 cells', 'cells', 'THP-1']
+            ㄴ**1th candidate**
+             ㄴcandidate: THP-1
+             ㄴknowledge: The semantic type of THP-1 is cell_line. 
+             ㄴcand_exp_pair: ['THP-1', "Based on the given knowledge, the semantic type of THP-1 is 'cell_line'. Cell lines are immortalized cells with properties similar to cells in their tissue of origin and are commonly used in research. In the given paragraph, THP-1 cells are mentioned in the context of LPS activation and the subsequent phosphorylation and increase in mRNA and protein levels of MAD3. This indicates that THP-1 cells are being used as a model system to study cellular responses to LPS activation. Therefore, the class of the entity THP-1 is cell_line."]
+
+
+<<21th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('IL-1alpha promoter', 'DNA')
+
+     * before_verification_prediction: ('human IL-1alpha promoter', 'DNA')
+
+     * verification result: ['promoter', 'DNA']
+
+     ㄴindex: 140-3
+
+     ㄴcontext: To analyze the mechanisms that lead to the expression of IL-1alpha in HTLV-I-infected cell lines , we studied regulatory regions of the human IL-1alpha promoter involved in activation of the IL-1alpha gene .
+     ㄴcand_list: ['human', 'IL-1alpha', 'IL-1alpha promoter', 'promoter']
+            ㄴ**1th candidate**
+             ㄴcandidate: promoter
+             ㄴknowledge: The semantic type of promoter is DNA. 
+             ㄴcand_exp_pair: ['promoter', 'Based on the given knowledge, the semantic type of promoter is DNA. In molecular biology, a promoter is a region of DNA that initiates the transcription of a particular gene. It plays a crucial role in gene expression by providing a binding site for RNA polymerase and transcription factors. Since promoters are specific DNA sequences involved in gene regulation, the class of the entity "promoter" is DNA.']
+
+
+<<22th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('Ca2+/calmodulin-dependent protein phosphatase', 'protein')
+
+     * before_verification_prediction: ('Ca2+/calmodulin-dependent protein phosphatase', 'protein')
+
+     * verification result: ['protein phosphatase', 'protein']
+
+     ㄴindex: 142-4
+
+     ㄴcontext: Earlier studies on the IL-2 gene expression showed that overexpression of calcineurin ( CN ) , a Ca2+/calmodulin-dependent protein phosphatase , can stimulate transcription from the IL-2 promoter through the NF-AT-binding site .
+     ㄴcand_list: ['protein', 'phosphatase', 'Ca2+/calmodulin-dependent protein phosphatase', 'protein phosphatase', 'protein phosphatase ,']
+            ㄴ**1th candidate**
+             ㄴcandidate: protein phosphatase ,
+             ㄴknowledge: The semantic type of protein phosphatase , is protein. 
+             ㄴcand_exp_pair: ['protein phosphatase ,', "Based on the given knowledge, the semantic type of protein phosphatase is 'protein'. Proteins are large molecules that perform various functions in the body, including acting as enzymes and signaling molecules. In this case, protein phosphatase is described as a type of protein that functions as a phosphatase, which is an enzyme that removes phosphate groups from other molecules. Therefore, the class of the entity 'protein phosphatase' is protein."]
+
+
+<<23th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('IL-2 promoter', 'DNA')
+
+     * before_verification_prediction: ('IL-2 promoter', 'DNA')
+
+     * verification result: ['promoter', 'DNA']
+
+     ㄴindex: 142-5
+
+     ㄴcontext: Earlier studies on the IL-2 gene expression showed that overexpression of calcineurin ( CN ) , a Ca2+/calmodulin-dependent protein phosphatase , can stimulate transcription from the IL-2 promoter through the NF-AT-binding site .
+     ㄴcand_list: ['IL-2', 'IL-2 promoter', 'promoter']
+            ㄴ**1th candidate**
+             ㄴcandidate: promoter
+             ㄴknowledge: The semantic type of promoter is DNA. 
+             ㄴcand_exp_pair: ['promoter', "Based on the given knowledge, the semantic type of promoter is DNA. In molecular biology, a promoter is a region of DNA that initiates the transcription of a particular gene. It plays a crucial role in gene expression by providing a binding site for RNA polymerase and transcription factors. Since the semantic type of promoter is DNA and it specifically refers to a region of DNA involved in gene transcription, the class of the entity 'promoter' is DNA."]
+
+
+<<24th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('human T cell leukemia Jurkat cells', 'cell_line')
+
+     * before_verification_prediction: ('human T cell leukemia Jurkat cells', 'cell_line')
+
+     * verification result: ['Jurkat', 'cell_line']
+
+     ㄴindex: 146-5
+
+     ㄴcontext: Granulocyte-macrophage colony-stimulating factor ( GM-CSF ) and interleukin-2 ( IL-2 ) are produced by stimulation with phorbol-12-myristate acetate ( PMA ) and calcium ionophore ( A23187 ) in human T cell leukemia Jurkat cells .
+     ㄴcand_list: ['human', 'T cell', 'T cell leukemia', 'cell', 'leukemia', 'Jurkat cells', 'cells', 'Jurkat']
+            ㄴ**1th candidate**
+             ㄴcandidate: Jurkat
+             ㄴknowledge: The semantic type of Jurkat is cell_line. 
+             ㄴcand_exp_pair: ['Jurkat', "Based on the given knowledge, the semantic type of Jurkat is 'cell_line'. Cell lines are immortalized cells that are commonly used in research to study various cellular processes and responses. In the given paragraph, Jurkat cells are specifically mentioned in the context of being used for stimulation with phorbol-12-myristate acetate (PMA) and calcium ionophore (A23187). This indicates that Jurkat cells are being used as a model system to study the production of granulocyte-macrophage colony-stimulating factor (GM-CSF) and interleukin-2 (IL-2) in response to stimulation.\n\nTherefore, based on the semantic type information and the context provided, the class of the entity Jurkat is cell_line."]
+
+
+<<25th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('T lymphocytes', 'cell_type')
+
+     * before_verification_prediction: ('T lymphocytes', 'cell_type')
+
+     * verification result: ['lymphocytes', 'cell_type']
+
+     ㄴindex: 152-1
+
+     ㄴcontext: To determine whether the defect in the patient 's T lymphocytes involved a trans-acting factor common to the affected lymphokine genes , we examined the ability of nuclear factors from the patient 's T lymphocytes to bind response elements present in the regulatory region of IL2 .
+     ㄴcand_list: ['T lymphocytes', 'lymphocytes']
+            ㄴ**1th candidate**
+             ㄴcandidate: lymphocytes
+             ㄴknowledge: The definition of lymphocytes is ["White blood cells formed in the body's lymphoid tissue. The nucleus is round or ovoid with coarse, irregularly clumped chromatin while the cytoplasm is typically pale blue with azurophilic (if any) granules. Most lymphocytes can be classified as either T or B (with subpopulations of each), or NATURAL KILLER CELLS."].  The semantic type of lymphocytes is ['Cell'].  
+             ㄴcand_exp_pair: ['lymphocytes', 'Based on the given knowledge, the definition of lymphocytes is "White blood cells formed in the body\'s lymphoid tissue." This definition indicates that lymphocytes are a type of cell, specifically a type of white blood cell. Therefore, the class of the entity lymphocytes is cell_type.']
+
+
+<<26th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('nuclear factors', 'protein')
+
+     * before_verification_prediction: ('nuclear factors', 'protein')
+
+     * verification result: ['factors', 'protein']
+
+     ㄴindex: 152-4
+
+     ㄴcontext: To determine whether the defect in the patient 's T lymphocytes involved a trans-acting factor common to the affected lymphokine genes , we examined the ability of nuclear factors from the patient 's T lymphocytes to bind response elements present in the regulatory region of IL2 .
+     ㄴcand_list: ['nuclear factors', 'factors']
+            ㄴ**1th candidate**
+             ㄴcandidate: factors
+             ㄴknowledge: The semantic type of factors is protein. 
+             ㄴcand_exp_pair: ['factors', 'Based on the given knowledge, the semantic type of factors is \'protein\'. Proteins are large molecules that perform various functions in the body, including acting as transcription factors that regulate gene expression. In the given context, the entity "factors" is mentioned in relation to nuclear factors from the patient\'s T lymphocytes that bind response elements present in the regulatory region of IL2, indicating their role in gene regulation. Therefore, considering the semantic type of factors as a protein and its involvement in gene regulation, the class of the entity "factors" is protein.']
+
+
+<<27th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('T lymphocytes', 'cell_type')
+
+     * before_verification_prediction: ('T lymphocytes', 'cell_type')
+
+     * verification result: ['lymphocytes', 'cell_type']
+
+     ㄴindex: 152-5
+
+     ㄴcontext: To determine whether the defect in the patient 's T lymphocytes involved a trans-acting factor common to the affected lymphokine genes , we examined the ability of nuclear factors from the patient 's T lymphocytes to bind response elements present in the regulatory region of IL2 .
+     ㄴcand_list: ['T lymphocytes', 'lymphocytes']
+            ㄴ**1th candidate**
+             ㄴcandidate: lymphocytes
+             ㄴknowledge: The definition of lymphocytes is ["White blood cells formed in the body's lymphoid tissue. The nucleus is round or ovoid with coarse, irregularly clumped chromatin while the cytoplasm is typically pale blue with azurophilic (if any) granules. Most lymphocytes can be classified as either T or B (with subpopulations of each), or NATURAL KILLER CELLS."].  The semantic type of lymphocytes is ['Cell'].  
+             ㄴcand_exp_pair: ['lymphocytes', 'Based on the given knowledge, the definition of lymphocytes is "White blood cells formed in the body\'s lymphoid tissue." This definition indicates that lymphocytes are a type of cell, specifically a type of white blood cell. Therefore, the class of the entity lymphocytes is cell_type.']
+
+
+<<28th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('IL-2R alpha', 'protein')
+
+     * before_verification_prediction: ('IL-2R alpha', 'protein')
+
+     * verification result: ['alpha', 'protein']
+
+     ㄴindex: 157-4
+
+     ㄴcontext: In T cells stimulated with purified phytohemagglutinin ( PHA-p ) and 4 beta-phorbol 12-myristate 13-acetate ( PMA ) addition of DM to the cultures resulted in a 60 % reduction in IL-2R alpha and a 30 % reduction in IL-2R beta membrane expression compared to T cells cultured in the absence of DM ( p < 0.01 ) .
+     ㄴcand_list: ['IL-2R', 'IL-2R alpha', 'alpha']
+            ㄴ**1th candidate**
+             ㄴcandidate: alpha
+             ㄴknowledge: The semantic type of alpha is protein. 
+             ㄴcand_exp_pair: ['alpha', "Based on the given knowledge, the semantic type of 'alpha' is protein. Proteins are large molecules that perform various functions in the body, including acting as receptors and membrane-bound proteins. In the given context, 'alpha' is mentioned in relation to IL-2R alpha, which is a receptor subunit involved in interleukin-2 signaling. Since the semantic type of 'alpha' is protein and it is specifically mentioned in the context of a receptor subunit, it aligns with the role of 'alpha' as a protein. Therefore, the class of the entity 'alpha' is protein."]
+
+
+<<29th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('TCF-1 alpha', 'protein')
+
+     * before_verification_prediction: ('TCF-1 alpha', 'protein')
+
+     * verification result: ['alpha', 'protein']
+
+     ㄴindex: 162-3
+
+     ㄴcontext: Using amino acid sequence information derived from the DNA affinity-purified protein , we have now isolated cDNA clones encoding TCF-1 alpha .
+     ㄴcand_list: ['TCF-1', 'TCF-1 alpha', 'alpha']
+            ㄴ**1th candidate**
+             ㄴcandidate: alpha
+             ㄴknowledge: The semantic type of alpha is protein. 
+             ㄴcand_exp_pair: ['alpha', "Based on the given knowledge, the semantic type of alpha is 'protein'. Proteins are large molecules that perform various functions in the body. In the given context, alpha is mentioned in relation to the amino acid sequence information derived from the DNA affinity-purified protein and the isolation of cDNA clones encoding TCF-1 alpha. This indicates that alpha is a component of a protein or a protein itself. Therefore, based on the semantic type information and the context, the class of the entity alpha is protein."]
+
+
+<<30th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('DNA-binding proteins', 'protein')
+
+     * before_verification_prediction: ('DNA-binding proteins', 'protein')
+
+     * verification result: ['proteins', 'protein']
+
+     ㄴindex: 167-1
+
+     ㄴcontext: Several DNA-binding proteins are known to bind this sequence .
+     ㄴcand_list: ['DNA-binding proteins', 'proteins']
+            ㄴ**1th candidate**
+             ㄴcandidate: proteins
+             ㄴknowledge: The definition of proteins is ['Linear POLYPEPTIDES that are synthesized on RIBOSOMES and may be further modified, crosslinked, cleaved, or assembled into complex proteins with several subunits. The specific sequence of AMINO ACIDS determines the shape the polypeptide will take, during PROTEIN FOLDING, and the function of the protein.'].  The semantic type of proteins is ['Amino Acid, Peptide, or Protein', 'Biologically Active Substance'].  
+             ㄴcand_exp_pair: ['proteins', 'Based on the given knowledge, the definition of proteins is \'Linear POLYPEPTIDES that are synthesized on RIBOSOMES and may be further modified, crosslinked, cleaved, or assembled into complex proteins with several subunits.\' This aligns with the semantic type of proteins as \'Amino Acid, Peptide, or Protein\' and \'Biologically Active Substance\'. Proteins are large molecules that perform various functions in the body, including binding to other molecules such as DNA. In the given context, the entity "proteins" is specifically mentioned as DNA-binding proteins, indicating their role in interacting with DNA molecules. Therefore, based on the context and the knowledge provided, the class of the entity "proteins" is protein.']
+
+
+<<31th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('normal and leukemic B and T cell precursors and T lymphocytes', 'cell_type')
+
+     * before_verification_prediction: ('normal and leukemic B and T cell precursors', 'cell_type')
+
+     * verification result: ['precursors', 'cell_type']
+
+     ㄴindex: 169-3
+
+     ㄴcontext: Interleukin-7 ( IL-7 ) stimulates the proliferation of normal and leukemic B and T cell precursors and T lymphocytes .
+     ㄴcand_list: ['T cell', 'cell', 'normal', 'B', 'T cell precursors', 'precursors']
+            ㄴ**1th candidate**
+             ㄴcandidate: precursors
+             ㄴknowledge: The semantic type of precursors is cell_type. 
+             ㄴcand_exp_pair: ['precursors', "Based on the given knowledge that the semantic type of precursors is cell_type, we can determine the class of the entity 'precursors' as cell_type. In the context of the paragraph, it is mentioned that interleukin-7 (IL-7) stimulates the proliferation of normal and leukemic B and T cell precursors and T lymphocytes. Since precursors are mentioned in the context of cell proliferation, it aligns with the role of cell_type in cellular processes. Therefore, the class of the entity 'precursors' is cell_type."]
+
+
+<<32th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('cytokine', 'protein')
+
+     * before_verification_prediction: ('inflammatory cytokine', 'protein')
+
+     * verification result: ['inflammatory cytokine', 'protein']
+
+     ㄴindex: 172-1
+
+     ㄴcontext: No evidence for inflammatory cytokine production was obtained under these conditions .
+     ㄴcand_list: ['cytokine', 'inflammatory cytokine']
+            ㄴ**1th candidate**
+             ㄴcandidate: inflammatory cytokine
+             ㄴknowledge: The semantic type of inflammatory cytokine is protein. 
+             ㄴcand_exp_pair: ['inflammatory cytokine', 'Based on the given knowledge, the semantic type of inflammatory cytokine is \'protein\'. Proteins are large molecules that perform various functions in the body, including acting as signaling molecules and mediators of immune responses. Inflammatory cytokines specifically refer to a group of proteins that regulate inflammation and immune responses in the body. They are involved in coordinating the body\'s response to infection, injury, or disease.\n\nTherefore, based on the semantic type information provided, the class of the entity "inflammatory cytokine" is protein.']
+
+
+<<33th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('Ah receptor', 'protein')
+
+     * before_verification_prediction: ('Ah receptor', 'protein')
+
+     * verification result: ['receptor', 'protein']
+
+     ㄴindex: 176-1
+
+     ㄴcontext: This shows that the induction of gene expression by FICZ and UV is Ah receptor dependent .
+     ㄴcand_list: ['Ah receptor', 'receptor']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptor
+             ㄴknowledge: The semantic type of receptor is protein. 
+             ㄴcand_exp_pair: ['receptor', 'Based on the given knowledge, the semantic type of the entity "receptor" is protein. Proteins are large molecules that perform various functions in the body, including acting as receptors for hormones and other signaling molecules. In this case, the entity "receptor" is specifically classified as a protein. Therefore, the class of the entity "receptor" is protein.']
+
+
+<<34th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('tat gene', 'DNA')
+
+     * before_verification_prediction: ('tat gene', 'DNA')
+
+     * verification result: ['tat', 'DNA']
+
+     ㄴindex: 191-1
+
+     ㄴcontext: Mutations in the tat gene have been shown to block HIV replication in human T cells .
+     ㄴcand_list: ['tat gene', 'gene', 'tat']
+            ㄴ**1th candidate**
+             ㄴcandidate: tat
+             ㄴknowledge: The semantic type of tat is DNA. 
+             ㄴcand_exp_pair: ['tat', "Based on the given knowledge that the semantic type of tat is DNA, we can determine the class of the entity 'tat' as DNA. In the context of the paragraph, it is mentioned that mutations in the tat gene have been shown to block HIV replication in human T cells. This indicates that tat is a gene associated with HIV replication and is likely a DNA sequence. Therefore, the class of the entity tat is DNA."]
+
+
+<<35th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('splenic B cells', 'cell_type')
+
+     * before_verification_prediction: ('normal splenic B cells', 'cell_type')
+
+     * verification result: ['B cells', 'cell_type']
+
+     ㄴindex: 193-2
+
+     ㄴcontext: In contrast to MM cells , normal splenic B cells express dephosphorylated pRB .
+     ㄴcand_list: ['cells', 'normal', 'splenic B cells', 'B', 'B cells']
+            ㄴ**1th candidate**
+             ㄴcandidate: B cells
+             ㄴknowledge: The semantic type of B cells is cell_type. 
+             ㄴcand_exp_pair: ['B cells', "Based on the given knowledge, the semantic type of B cells is 'cell_type'. B cells are a type of white blood cell that plays a crucial role in the immune system by producing antibodies. In the given context, normal splenic B cells are mentioned, indicating their role as a specific type of cell involved in immune responses. Therefore, the class of the entity B cells is cell_type."]
+
+
+<<36th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('dephosphorylated pRB', 'protein')
+
+     * before_verification_prediction: ('dephosphorylated pRB', 'protein')
+
+     * verification result: ['pRB', 'protein']
+
+     ㄴindex: 193-3
+
+     ㄴcontext: In contrast to MM cells , normal splenic B cells express dephosphorylated pRB .
+     ㄴcand_list: ['dephosphorylated pRB', 'pRB']
+            ㄴ**1th candidate**
+             ㄴcandidate: pRB
+             ㄴknowledge: The semantic type of pRB is protein. 
+             ㄴcand_exp_pair: ['pRB', "Based on the given knowledge, the semantic type of pRB is 'protein'. Proteins are large molecules that perform various functions in the body. In the given context, pRB is mentioned in relation to its phosphorylation state in normal splenic B cells. The pRB protein, also known as the retinoblastoma protein, plays a crucial role in cell cycle regulation and tumor suppression. Therefore, considering the semantic type of pRB as a protein and its known function in cell cycle regulation, the class of the entity pRB is protein."]
+
+
+<<37th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('transcription factor', 'protein')
+
+     * before_verification_prediction: ('Aiolos transcription factor', 'protein')
+
+     * verification result: ['Aiolos', 'protein']
+
+     ㄴindex: 195-2
+
+     ㄴcontext: Aiolos transcription factor controls cell death in T cells by regulating Bcl-2 expression and its cellular localization .
+     ㄴcand_list: ['transcription factor', 'Aiolos']
+            ㄴ**1th candidate**
+             ㄴcandidate: Aiolos
+             ㄴknowledge: The semantic type of Aiolos is DNA. 
+             ㄴcand_exp_pair: ['Aiolos', "Based on the given knowledge that the semantic type of Aiolos is DNA, we can determine the class of the entity. Aiolos is a transcription factor that controls cell death in T cells by regulating Bcl-2 expression and its cellular localization. Transcription factors are proteins that bind to specific DNA sequences to control the transcription of genetic information from DNA to RNA. However, the given semantic type of Aiolos is DNA, which is not consistent with the typical understanding of Aiolos as a protein involved in transcriptional regulation.\n\nTherefore, considering the semantic type provided, Aiolos is classified as DNA. However, it's important to note that this classification may seem contradictory to the typical understanding of Aiolos as a protein. It's possible that the semantic type provided may not accurately represent the entity in the given context. Nonetheless, based on the provided semantic type, the class of the entity Aiolos is DNA."]
+
+
+<<38th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('primary RNA transcript', 'RNA')
+
+     * before_verification_prediction: ('primary RNA transcript', 'RNA')
+
+     * verification result: ['RNA', 'RNA']
+
+     ㄴindex: 196-1
+
+     ㄴcontext: The primary RNA transcript of the gene is subject to alternative splicing to yield different variants which can either activate or repress gene expression .
+     ㄴcand_list: ['primary RNA transcript', 'RNA']
+            ㄴ**1th candidate**
+             ㄴcandidate: RNA
+             ㄴknowledge: The definition of RNA is ['A polynucleotide consisting essentially of chains with a repeating backbone of phosphate and ribose units to which nitrogenous bases are attached. RNA is unique among biological macromolecules in that it can encode genetic information, serve as an abundant structural component of cells, and also possesses catalytic activity. (Rieger et al., Glossary of Genetics: Classical and Molecular, 5th ed)'].  The semantic type of RNA is ['Nucleic Acid, Nucleoside, or Nucleotide'].  
+             ㄴcand_exp_pair: ['RNA', "Based on the given knowledge, the definition of RNA is 'A polynucleotide consisting essentially of chains with a repeating backbone of phosphate and ribose units to which nitrogenous bases are attached.' This aligns with the semantic type of RNA as 'Nucleic Acid, Nucleoside, or Nucleotide'. RNA is a type of nucleic acid that encodes genetic information and serves as a structural component of cells.\n\nIn the given paragraph, the entity RNA is mentioned as the primary transcript subject to alternative splicing to yield different variants that can either activate or repress gene expression. This indicates the functional role of RNA in gene expression regulation, which is consistent with its definition and semantic type as a nucleic acid involved in encoding genetic information and gene expression.\n\nTherefore, based on the provided knowledge and the context, the class of the entity RNA is RNA."]
+
+
+<<39th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('tissue factor ( TF ) receptor', 'protein')
+
+     * before_verification_prediction: ('tissue factor ( TF ) receptor', 'protein')
+
+     * verification result: ['receptor', 'protein']
+
+     ㄴindex: 198-2
+
+     ㄴcontext: Binding of plasma Factor VII/VIIa to the tissue factor ( TF ) receptor initiates the coagulation protease cascades .
+     ㄴcand_list: ['tissue', 'tissue factor', 'TF', 'receptor']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptor
+             ㄴknowledge: The semantic type of receptor is protein. 
+             ㄴcand_exp_pair: ['receptor', 'Based on the given knowledge, the semantic type of receptor is \'protein\'. Proteins are large molecules that perform various functions in the body, including acting as receptors for various ligands and initiating signaling cascades. In the given context, the entity "receptor" is specifically mentioned in relation to binding plasma Factor VII/VIIa to the tissue factor (TF) receptor, which initiates the coagulation protease cascades. This indicates that the entity "receptor" is a protein that plays a crucial role in initiating the coagulation protease cascades. Therefore, the class of the entity "receptor" is protein.']
+
+
+<<40th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('myeloid cells', 'cell_type')
+
+     * before_verification_prediction: ('myeloid cells', 'cell_type')
+
+     * verification result: ['myeloid', 'cell_type']
+
+     ㄴindex: 202-1
+
+     ㄴcontext: mRNA for c-fes has been detected exclusively in myeloid cells and vascular endothelial cells in adult mammals .
+     ㄴcand_list: ['myeloid cells', 'cells', 'myeloid']
+            ㄴ**1th candidate**
+             ㄴcandidate: myeloid
+             ㄴknowledge: The semantic type of myeloid is cell_type. 
+             ㄴcand_exp_pair: ['myeloid', "Based on the given knowledge, the semantic type of myeloid is 'cell_type'. Myeloid cells are a type of white blood cell that plays a crucial role in the immune system and are involved in various immune responses, such as phagocytosis and inflammation. In the given context, mRNA for c-fes has been detected exclusively in myeloid cells, indicating the specific expression of this gene in myeloid cells. Therefore, based on the semantic type information and the context provided, the class of the entity myeloid is cell_type."]
+
+
+<<41th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('monocytes', 'cell_type')
+
+     * before_verification_prediction: ('human monocytes', 'cell_type')
+
+     * verification result: ['human monocytes', 'cell_type']
+
+     ㄴindex: 207-1
+
+     ㄴcontext: The mechanisms regulating human immunodeficiency virus ( HIV ) persistence in human monocytes /macrophages are partially understood .
+     ㄴcand_list: ['human', 'monocytes', 'human monocytes']
+            ㄴ**1th candidate**
+             ㄴcandidate: human monocytes
+             ㄴknowledge: The semantic type of human monocytes is cell_type. 
+             ㄴcand_exp_pair: ['human monocytes', "Based on the given knowledge, the semantic type of human monocytes is 'cell_type'. Monocytes are a type of white blood cell that is a part of the human immune system. They are known for their role in immune response and inflammation. Therefore, the class of the entity 'human monocytes' is cell_type."]
+
+
+<<42th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('human T-cell line', 'cell_line')
+
+     * before_verification_prediction: ('human T-cell line', 'cell_line')
+
+     * verification result: ['T-cell line', 'cell_line']
+
+     ㄴindex: 212-3
+
+     ㄴcontext: Neutral SMase activity was assessed in membranes from Jurkat , a human T-cell line , and EL4 , a murine T-cell line .
+     ㄴcand_list: ['human', 'T-cell', 'human T-cell line', 'T-cell line']
+            ㄴ**1th candidate**
+             ㄴcandidate: T-cell line
+             ㄴknowledge: The semantic type of T-cell line is cell_line. 
+             ㄴcand_exp_pair: ['T-cell line', 'Based on the given knowledge, the semantic type of T-cell line is \'cell_line\'. Cell lines are cultured cells derived from either primary cells or tumor cells that can be propagated indefinitely in vitro. In the given context, "Jurkat" and "EL4" are specifically mentioned as human and murine T-cell lines, respectively. These cell lines are used as models for studying T-cell biology and immune responses. Therefore, the class of the entity "T-cell line" is cell_line.']
+
+
+<<43th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('murine T-cell line', 'cell_line')
+
+     * before_verification_prediction: ('murine T-cell line', 'cell_line')
+
+     * verification result: ['T-cell line', 'cell_line']
+
+     ㄴindex: 212-5
+
+     ㄴcontext: Neutral SMase activity was assessed in membranes from Jurkat , a human T-cell line , and EL4 , a murine T-cell line .
+     ㄴcand_list: ['T-cell', 'murine T-cell line', 'T-cell line']
+            ㄴ**1th candidate**
+             ㄴcandidate: T-cell line
+             ㄴknowledge: The semantic type of T-cell line is cell_line. 
+             ㄴcand_exp_pair: ['T-cell line', "Based on the given knowledge, the semantic type of T-cell line is 'cell_line'. Cell lines are cultured cells derived from either primary cells or tumor cells and are commonly used in biomedical research. In the given context, T-cell line refers to a type of cell line derived from T-cells, which are a type of white blood cell involved in the immune response. Therefore, the class of the entity T-cell line is cell_line."]
+
+
+<<44th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('CAEV LTR', 'DNA')
+
+     * before_verification_prediction: ('CAEV LTR', 'DNA')
+
+     * verification result: ['LTR', 'DNA']
+
+     ㄴindex: 231-1
+
+     ㄴcontext: The STAT-1 signaling pathway provides at least one mechanism for activation of the CAEV LTR by IFN-gamma in monocytes .
+     ㄴcand_list: ['CAEV', 'CAEV LTR', 'LTR']
+            ㄴ**1th candidate**
+             ㄴcandidate: LTR
+             ㄴknowledge: The semantic type of LTR is DNA. 
+             ㄴcand_exp_pair: ['LTR', "Based on the given knowledge, the semantic type of LTR is DNA. LTR stands for Long Terminal Repeat, which is a specific sequence found in retroviruses that is involved in the integration of the viral genome into the host cell's DNA. Since LTR is a DNA sequence associated with retroviruses, it falls under the class of DNA. Therefore, the class of the entity LTR is DNA."]
+
+
+<<45th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('CD8+ T cell prolymphocytic leukemia cells', 'cell_type')
+
+     * before_verification_prediction: ('CD8+ T cell prolymphocytic leukemia cells', 'cell_line')
+
+     * verification result: ['leukemia cells', 'cell_type']
+
+     ㄴindex: 232-2
+
+     ㄴcontext: IL-2 -induced growth of CD8+ T cell prolymphocytic leukemia cells mediated by NF-kappaB induction and IL-2 receptor alpha expression .
+     ㄴcand_list: ['T cell', 'cell', 'T cell prolymphocytic leukemia', 'prolymphocytic leukemia', 'leukemia', 'cells', 'CD8+', 'CD8+ T cell', 'leukemia cells']
+            ㄴ**1th candidate**
+             ㄴcandidate: leukemia cells
+             ㄴknowledge: The semantic type of leukemia cells is cell_type. 
+             ㄴcand_exp_pair: ['leukemia cells', "Based on the given knowledge, the semantic type of leukemia cells is 'cell_type'. Leukemia cells are a type of abnormal blood cell that originates from the bone marrow and typically circulate in the blood and infiltrate other tissues. They are characterized by uncontrolled proliferation and impaired differentiation. Therefore, the class of the entity 'leukemia cells' is cell_type."]
+
+
+<<46th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('p50 and p65 proteins', 'protein')
+
+     * before_verification_prediction: ('p50', 'protein')
+
+     * verification result: ['p50', 'protein']
+
+     ㄴindex: 239-1
+
+     ㄴcontext: The p50 and p65 proteins , constituents of the prototypic nuclear factor kappaB , were identified as components of the DNA-protein complexes by anti-peptide antibodies in gel supershift assays .
+     ㄴcand_list: ['p50']
+            ㄴ**1th candidate**
+             ㄴcandidate: p50
+             ㄴknowledge: The semantic type of p50 is protein. 
+             ㄴcand_exp_pair: ['p50', "Based on the given knowledge, the semantic type of p50 is 'protein'. Proteins are large molecules that perform various functions in the body, including being components of DNA-protein complexes. In the given paragraph, p50 is mentioned as a constituent of the prototypic nuclear factor kappaB and as a component of DNA-protein complexes. This aligns with the semantic type of p50 as a protein and its role as a component of DNA-protein complexes. Therefore, the class of the entity p50 is protein."]
+
+
+<<47th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('nuclear factor kappaB', 'protein')
+
+     * before_verification_prediction: ('nuclear factor kappaB', 'protein')
+
+     * verification result: ['kappaB', 'protein']
+
+     ㄴindex: 239-2
+
+     ㄴcontext: The p50 and p65 proteins , constituents of the prototypic nuclear factor kappaB , were identified as components of the DNA-protein complexes by anti-peptide antibodies in gel supershift assays .
+     ㄴcand_list: ['nuclear factor', 'nuclear factor kappaB', 'kappaB']
+            ㄴ**1th candidate**
+             ㄴcandidate: kappaB
+             ㄴknowledge: The semantic type of kappaB is protein. 
+             ㄴcand_exp_pair: ['kappaB', "Based on the given knowledge, the semantic type of kappaB is 'protein'. Proteins are large molecules that perform various functions in the body, including acting as components of cellular processes and signaling pathways. In the given paragraph, kappaB is mentioned as a component of the DNA-protein complexes, indicating its role as a protein involved in DNA binding and gene regulation. Therefore, the class of the entity kappaB is protein."]
+
+
+<<48th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('class I MHC antigen', 'protein')
+
+     * before_verification_prediction: ('class I MHC antigen', 'protein')
+
+     * verification result: ['MHC', 'protein']
+
+     ㄴindex: 247-4
+
+     ㄴcontext: The inability of E1A gene products to induce cytolytic susceptibility during infection was not explained by an inhibitory effect of viral infection on otherwise susceptible target cells or by viral gene effects on class I MHC antigen expression on target cells .
+     ㄴcand_list: ['antigen', 'class I', 'class I MHC antigen', 'MHC']
+            ㄴ**1th candidate**
+             ㄴcandidate: MHC
+             ㄴknowledge: The semantic type of MHC is protein. 
+             ㄴcand_exp_pair: ['MHC', 'Based on the given knowledge, the semantic type of MHC is protein. MHC, or major histocompatibility complex, is a group of proteins that play a crucial role in the immune system by presenting antigens to T cells, thereby initiating an immune response. MHC proteins are involved in antigen presentation and are essential for immune recognition and response. Therefore, based on the semantic type information provided, the class of the entity MHC is protein.']
+
+
+<<49th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('murine macrophage cell line RAW 264.7', 'cell_line')
+
+     * before_verification_prediction: ('murine macrophage cell line', 'cell_line')
+
+     * verification result: ['macrophage cell line', 'cell_line']
+
+     ㄴindex: 253-3
+
+     ㄴcontext: Consistent with this notion , we found that LPS stimulated AP-1 -mediated transcription of a transfected reporter gene in the murine macrophage cell line RAW 264.7 .
+     ㄴcand_list: ['macrophage', 'cell', 'cell line', 'macrophage cell', 'macrophage cell line']
+            ㄴ**1th candidate**
+             ㄴcandidate: macrophage cell line
+             ㄴknowledge: The semantic type of macrophage cell line is cell_line. 
+             ㄴcand_exp_pair: ['macrophage cell line', 'Based on the given knowledge, the semantic type of macrophage cell line is \'cell_line\'. Cell lines are immortalized cells that are commonly used in research to study various cellular processes and responses. In the given context, the entity "macrophage cell line" is specifically mentioned in relation to its response to LPS stimulation and its role in mediating the transcription of a transfected reporter gene. This aligns with the nature of cell lines as experimental models for studying cellular responses and gene expression.\n\nTherefore, based on the semantic type information and the context provided, the class of the entity "macrophage cell line" is cell_line.']
+
+
+<<50th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('Activated mononuclear cells', 'cell_type')
+
+     * before_verification_prediction: ('Activated mononuclear cells', 'cell_type')
+
+     * verification result: ['mononuclear cells', 'cell_type']
+
+     ㄴindex: 263-1
+
+     ㄴcontext: Activated mononuclear cells , particularly B cells which are in a state of chronic activation in HIV infected individuals , release HIV-inductive cytokines and thus play a potentially important role in the pathogenesis of HIV infection .
+     ㄴcand_list: ['cells', 'Activated mononuclear cells', 'mononuclear', 'mononuclear cells']
+            ㄴ**1th candidate**
+             ㄴcandidate: mononuclear cells
+             ㄴknowledge: The semantic type of mononuclear cells is cell_type. 
+             ㄴcand_exp_pair: ['mononuclear cells', "Based on the given knowledge, the semantic type of mononuclear cells is 'cell_type'. Mononuclear cells are a type of white blood cell characterized by a single, round nucleus. They include lymphocytes, monocytes, and some types of dendritic cells. In the context of the paragraph, activated mononuclear cells, particularly B cells, are mentioned as being in a state of chronic activation in HIV-infected individuals and releasing HIV-inductive cytokines. This aligns with the role of mononuclear cells, particularly B cells, in immune responses and cytokine production.\n\nTherefore, based on the semantic type information and the context provided, the class of the entity 'mononuclear cells' is cell_type."]
+
+
+<<51th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('vascular cell adhesion molecule', 'protein')
+
+     * before_verification_prediction: ('vascular cell adhesion molecule', 'protein')
+
+     * verification result: ['adhesion molecule', 'protein']
+
+     ㄴindex: 265-2
+
+     ㄴcontext: Here we investigate the hypothesis that low shear-induced activation of NF-kappaB is responsible for enhanced expression of vascular cell adhesion molecule ( VCAM-1 ) resulting in augmented endothelial cell-monocyte ( EC-Mn ) adhesion and that this activation is dependent on intracellular oxidant activity .
+     ㄴcand_list: ['cell', 'cell adhesion', 'cell adhesion molecule', 'vascular cell adhesion molecule', 'adhesion molecule']
+            ㄴ**1th candidate**
+             ㄴcandidate: adhesion molecule
+             ㄴknowledge: The semantic type of adhesion molecule is protein. 
+             ㄴcand_exp_pair: ['adhesion molecule', 'Based on the given knowledge, the semantic type of adhesion molecule is \'protein\'. Proteins are large molecules that perform various functions in the body, including acting as adhesion molecules that mediate cell-cell or cell-matrix interactions. In the given context, the adhesion molecule is specifically mentioned as vascular cell adhesion molecule (VCAM-1), which is known to be a protein involved in mediating interactions between endothelial cells and monocytes. Therefore, the class of the entity "adhesion molecule" is protein.']
+
+
+<<52th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('immediate-early transcripts', 'RNA')
+
+     * before_verification_prediction: ('immediate-early transcripts', 'RNA')
+
+     * verification result: ['transcripts', 'RNA']
+
+     ㄴindex: 270-1
+
+     ㄴcontext: Taken together , ciprofloxacin increased the levels of immediate-early transcripts , enhanced IL-2 and metallothionein promoter induction , and upregulated AP-1 concentrations in primary lymphocytes , reflecting a program commonly observed in mammalian stress responses .
+     ㄴcand_list: ['immediate-early transcripts', 'transcripts']
+            ㄴ**1th candidate**
+             ㄴcandidate: transcripts
+             ㄴknowledge: The semantic type of transcripts is RNA. 
+             ㄴcand_exp_pair: ['transcripts', 'Based on the given knowledge, the semantic type of transcripts is RNA. RNA, or ribonucleic acid, is a molecule that plays a crucial role in various cellular processes, including gene expression and protein synthesis. In the context of the paragraph, the entity "transcripts" refers to RNA molecules that are involved in the process of gene expression, particularly immediate-early transcripts. Immediate-early transcripts are a type of RNA that are rapidly synthesized in response to extracellular signals and are involved in the early stages of gene expression regulation.\n\nTherefore, based on the semantic type information and the context provided, the class of the entity "transcripts" is RNA.']
+
+
+<<53th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('type I and type II interferons', 'protein')
+
+     * before_verification_prediction: ('type I and type II interferons', 'protein')
+
+     * verification result: ['interferons', 'protein']
+
+     ㄴindex: 293-3
+
+     ㄴcontext: Inhibition of IL-4 -inducible gene expression in human monocytes by type I and type II interferons .
+     ㄴcand_list: ['type I', 'interferons']
+            ㄴ**1th candidate**
+             ㄴcandidate: interferons
+             ㄴknowledge: The semantic type of interferons is protein. 
+             ㄴcand_exp_pair: ['interferons', "Based on the given knowledge, the semantic type of interferons is 'protein'. Proteins are large molecules that perform various functions in the body, including acting as signaling molecules and mediators of immune responses. In the given context, interferons are mentioned as signaling molecules that inhibit IL-4-inducible gene expression in human monocytes. This aligns with the role of interferons as protein signaling molecules involved in immune responses. Therefore, the class of the entity interferons is protein."]
+
+
+<<54th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('interleukin 2 ( IL-2 ) gene', 'DNA')
+
+     * before_verification_prediction: ('interleukin 2 ( IL-2 ) gene', 'DNA')
+
+     * verification result: ['gene', 'DNA']
+
+     ㄴindex: 295-1
+
+     ㄴcontext: Both signal cascades contribute to the induction of the interleukin 2 ( IL-2 ) gene during T-cell activation .
+     ㄴcand_list: ['interleukin', 'interleukin 2', 'IL-2', 'gene']
+            ㄴ**1th candidate**
+             ㄴcandidate: gene
+             ㄴknowledge: The definition of gene is ['A category of nucleic acid sequences that function as units of heredity and which code for the basic instructions for the development, reproduction, and maintenance of organisms.'].  The semantic type of gene is ['Gene or Genome'].  
+             ㄴcand_exp_pair: ['gene', "Based on the given knowledge, the definition of gene is 'A category of nucleic acid sequences that function as units of heredity and which code for the basic instructions for the development, reproduction, and maintenance of organisms.' This aligns with the semantic type of gene as 'Gene or Genome'. Genes are fundamental units of heredity that encode instructions for various biological processes.\n\nIn the given context, the entity 'gene' is specifically mentioned in relation to the induction of the interleukin 2 (IL-2) gene during T-cell activation. Interleukin 2 (IL-2) is a cytokine that plays a key role in the immune response, and its gene regulation is crucial for T-cell activation. Since genes are the basic units of heredity and code for the development and maintenance of organisms, the class of the entity 'gene' in this context is DNA.\n\nTherefore, the class of the entity 'gene' is DNA, as it represents a nucleic acid sequence that codes for the basic instructions for the development, reproduction, and maintenance of organisms, specifically in the context of the interleukin 2 (IL-2) gene during T-cell activation."]
+
+
+<<55th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('transcription factors', 'protein')
+
+     * before_verification_prediction: ('transcription factors', 'protein')
+
+     * verification result: ['factors', 'protein']
+
+     ㄴindex: 296-2
+
+     ㄴcontext: Once activated , the GR , can mediate his effects through direct binding on the DNA or via protein/protein interactions with transcription factors .
+     ㄴcand_list: ['transcription factors', 'factors']
+            ㄴ**1th candidate**
+             ㄴcandidate: factors
+             ㄴknowledge: The semantic type of factors is protein. 
+             ㄴcand_exp_pair: ['factors', 'Based on the given knowledge, the semantic type of factors is \'protein\'. Proteins are large molecules that perform various functions in the body, including acting as transcription factors that regulate gene expression. In the given context, the entity "factors" is mentioned in relation to protein/protein interactions with transcription factors, indicating its role as a type of protein involved in gene regulation. Therefore, the class of the entity "factors" is protein.']
+
+
+<<56th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('restriction enzymes', 'protein')
+
+     * before_verification_prediction: ('restriction enzymes', 'protein')
+
+     * verification result: ['enzymes', 'protein']
+
+     ㄴindex: 297-1
+
+     ㄴcontext: DNA accessibility to restriction enzymes within the chromosomal copy of the vitellogenin gene B1 promoter shows that the estrogen responsive unit and the promoter proximal region are sensitive to digestion in uninduced and estrogen-induced hepatocytes but not in erythrocyte nuclei .
+     ㄴcand_list: ['restriction enzymes', 'enzymes']
+            ㄴ**1th candidate**
+             ㄴcandidate: enzymes
+             ㄴknowledge: The semantic type of enzymes is protein. 
+             ㄴcand_exp_pair: ['enzymes', "Based on the given knowledge, the semantic type of enzymes is 'protein'. Enzymes are biological molecules, typically proteins, that catalyze specific chemical reactions in the body. They play crucial roles in various cellular processes, including DNA accessibility and digestion. In the given context, the entity 'enzymes' is specifically mentioned in relation to DNA accessibility to restriction enzymes within the chromosomal copy of the vitellogenin gene B1 promoter. This indicates that the enzymes involved are likely to be proteins responsible for DNA digestion and modification.\n\nTherefore, based on the semantic type information and the context provided, the class of the entity 'enzymes' is protein."]
+
+
+<<57th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('vitellogenin gene B1 promoter', 'DNA')
+
+     * before_verification_prediction: ('vitellogenin gene B1 promoter', 'DNA')
+
+     * verification result: ['promoter', 'DNA']
+
+     ㄴindex: 297-2
+
+     ㄴcontext: DNA accessibility to restriction enzymes within the chromosomal copy of the vitellogenin gene B1 promoter shows that the estrogen responsive unit and the promoter proximal region are sensitive to digestion in uninduced and estrogen-induced hepatocytes but not in erythrocyte nuclei .
+     ㄴcand_list: ['vitellogenin', 'gene', 'vitellogenin gene B1 promoter', 'B1', 'promoter']
+            ㄴ**1th candidate**
+             ㄴcandidate: promoter
+             ㄴknowledge: The semantic type of promoter is DNA. 
+             ㄴcand_exp_pair: ['promoter', 'Based on the given knowledge, the semantic type of the entity "promoter" is DNA. In molecular biology, a promoter is a region of DNA that initiates the transcription of a particular gene. It plays a crucial role in gene expression and regulation. Since the semantic type of promoter is DNA and it is specifically mentioned in the context of DNA accessibility to restriction enzymes within the chromosomal copy of the vitellogenin gene B1, it is evident that the entity "promoter" belongs to the class DNA. Therefore, the class of the entity "promoter" is DNA.']
+
+
+<<58th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('promoter proximal region', 'DNA')
+
+     * before_verification_prediction: ('promoter proximal region', 'DNA')
+
+     * verification result: ['proximal region', 'DNA']
+
+     ㄴindex: 297-4
+
+     ㄴcontext: DNA accessibility to restriction enzymes within the chromosomal copy of the vitellogenin gene B1 promoter shows that the estrogen responsive unit and the promoter proximal region are sensitive to digestion in uninduced and estrogen-induced hepatocytes but not in erythrocyte nuclei .
+     ㄴcand_list: ['promoter', 'promoter proximal region', 'proximal region']
+            ㄴ**1th candidate**
+             ㄴcandidate: proximal region
+             ㄴknowledge: The semantic type of proximal region is DNA. 
+             ㄴcand_exp_pair: ['proximal region', 'Based on the given knowledge, the semantic type of proximal region is DNA. In molecular biology, the term "proximal region" typically refers to a specific sequence of DNA that is located close to the promoter of a gene and plays a role in regulating gene expression. Since the entity "proximal region" is associated with DNA and its regulatory function, the class of the entity proximal region is DNA.']
+
+
+<<59th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('T lymphocyte', 'cell_type')
+
+     * before_verification_prediction: ('T lymphocyte', 'cell_type')
+
+     * verification result: ['lymphocyte activation', 'cell_type']
+
+     ㄴindex: 298-1
+
+     ㄴcontext: T lymphocyte activation and interleukin-2 ( IL-2 ) production require at least two signals , generated by phorbol ester ( TPA ) and Ca2+ ionophore or costimulation of the T cell receptor ( TCR ) and the CD28 auxiliary receptor .
+     ㄴcand_list: ['T lymphocyte', 'lymphocyte', 'lymphocyte activation']
+            ㄴ**1th candidate**
+             ㄴcandidate: lymphocyte activation
+             ㄴknowledge: The definition of lymphocyte activation is ['Morphologic alteration of small B LYMPHOCYTES or T LYMPHOCYTES in culture into large blast-like cells able to synthesize DNA and RNA and to divide mitotically. It is induced by INTERLEUKINS; MITOGENS such as PHYTOHEMAGGLUTININS, and by specific ANTIGENS. It may also occur in vivo as in GRAFT REJECTION.'].  The semantic type of lymphocyte activation is ['Cell Function'].  
+             ㄴcand_exp_pair: ['lymphocyte activation', "Based on the given knowledge, the definition of lymphocyte activation is 'Morphologic alteration of small B LYMPHOCYTES or T LYMPHOCYTES in culture into large blast-like cells able to synthesize DNA and RNA and to divide mitotically.' This definition indicates that lymphocyte activation is a cell function involving the morphological alteration of B or T lymphocytes, leading to their ability to synthesize DNA and RNA and divide mitotically. Therefore, the class of the entity lymphocyte activation is cell_type."]
+
+
+<<60th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('T cell receptor', 'protein')
+
+     * before_verification_prediction: ('T cell receptor', 'protein')
+
+     * verification result: ['receptor', 'protein']
+
+     ㄴindex: 298-4
+
+     ㄴcontext: T lymphocyte activation and interleukin-2 ( IL-2 ) production require at least two signals , generated by phorbol ester ( TPA ) and Ca2+ ionophore or costimulation of the T cell receptor ( TCR ) and the CD28 auxiliary receptor .
+     ㄴcand_list: ['T cell', 'T cell receptor', 'cell', 'receptor']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptor
+             ㄴknowledge: The semantic type of receptor is protein. 
+             ㄴcand_exp_pair: ['receptor', 'Based on the given knowledge, the semantic type of receptor is protein. Proteins are large molecules that perform various functions in the body, including acting as receptors for signaling molecules. In the given context, the entity "receptor" is mentioned in relation to the T cell receptor (TCR) and the CD28 auxiliary receptor, both of which are protein receptors involved in T lymphocyte activation and signaling. Therefore, based on the semantic type information and the context, the class of the entity "receptor" is protein.']
+
+
+<<61th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('CD28 auxiliary receptor', 'protein')
+
+     * before_verification_prediction: ('CD28 auxiliary receptor', 'protein')
+
+     * verification result: ['receptor', 'protein']
+
+     ㄴindex: 298-6
+
+     ㄴcontext: T lymphocyte activation and interleukin-2 ( IL-2 ) production require at least two signals , generated by phorbol ester ( TPA ) and Ca2+ ionophore or costimulation of the T cell receptor ( TCR ) and the CD28 auxiliary receptor .
+     ㄴcand_list: ['CD28', 'CD28 auxiliary receptor', 'receptor']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptor
+             ㄴknowledge: The semantic type of receptor is protein. 
+             ㄴcand_exp_pair: ['receptor', 'Based on the given knowledge, the semantic type of receptor is \'protein\'. Proteins are large molecules that perform various functions in the body, including acting as receptors for signaling molecules. In the given context, the entity "receptor" is mentioned in relation to the T cell receptor (TCR) and the CD28 auxiliary receptor, both of which are protein receptors involved in T lymphocyte activation and signaling. Therefore, based on the semantic type information and the context, the class of the entity "receptor" is protein.']
+
+
+<<62th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('parent cell line', 'cell_line')
+
+     * before_verification_prediction: ('parent cell line U937', 'cell_line')
+
+     * verification result: ['U937', 'cell_line']
+
+     ㄴindex: 304-3
+
+     ㄴcontext: NF-kB levels were higher in unstimulated U1 cells as compared to the parent cell line U937 .
+     ㄴcand_list: ['cell', 'cell line', 'parent cell line', 'U937']
+            ㄴ**1th candidate**
+             ㄴcandidate: U937
+             ㄴknowledge: The semantic type of U937 is cell_line. 
+             ㄴcand_exp_pair: ['U937', "Based on the given knowledge, the semantic type of U937 is 'cell_line'. Cell lines are immortalized cells that are derived from specific tissues or cell types and are commonly used in research for various purposes, such as studying cellular processes and disease mechanisms. In the given context, U937 is mentioned as a cell line, specifically in comparison to another cell line, U1. Therefore, the class of the entity U937 is cell_line."]
+
+
+<<63th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('wild-type LMP1', 'protein')
+
+     * before_verification_prediction: ('wild-type LMP1', 'protein')
+
+     * verification result: ['LMP1', 'protein']
+
+     ㄴindex: 312-2
+
+     ㄴcontext: TRADD associated with wild-type LMP1 but not with isoleucine-mutated LMP1 in mammalian cells , and TRADD constitutively associated with LMP1 in EBV-transformed cells .
+     ㄴcand_list: ['wild-type', 'wild-type LMP1', 'LMP1']
+            ㄴ**1th candidate**
+             ㄴcandidate: LMP1
+             ㄴknowledge: The semantic type of LMP1 is protein. 
+             ㄴcand_exp_pair: ['LMP1', "Based on the given knowledge, the semantic type of LMP1 is 'protein'. Proteins are large molecules that perform various functions in the body, including acting as receptors, enzymes, and structural components. In the given context, LMP1 is associated with TRADD in mammalian cells and constitutively associated with LMP1 in EBV-transformed cells. This association with TRADD and its constitutive nature in EBV-transformed cells suggests that LMP1 likely plays a role in signaling pathways or cellular processes, which aligns with its classification as a protein.\n\nTherefore, the class of the entity LMP1 is protein."]
+
+
+<<64th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('transcription factor', 'protein')
+
+     * before_verification_prediction: ('eukaryotic transcription factor nuclear factor-kappa B', 'protein')
+
+     * verification result: ['NF-kappa B', 'protein']
+
+     ㄴindex: 314-1
+
+     ㄴcontext: The eukaryotic transcription factor nuclear factor-kappa B ( NF-kappa B ) participates in many parts of the genetic program mediating T lymphocyte activation and growth .
+     ㄴcand_list: ['transcription factor', 'eukaryotic transcription factor', 'nuclear factor-kappa B', 'transcription factor nuclear factor-kappa B', 'factor-kappa B', 'B']
+            ㄴ**1th candidate**
+             ㄴcandidate: B
+             ㄴknowledge: The semantic type of B is DNA. 
+             ㄴcand_exp_pair: ['B', 'Based on the given knowledge, the semantic type of B is DNA. DNA, or deoxyribonucleic acid, is a molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms. In the given context, "B" is mentioned in relation to the genetic program mediating T lymphocyte activation and growth. Since "B" is identified as a DNA, it is likely a part of a DNA sequence involved in the genetic program mediating T lymphocyte activation and growth. Therefore, the class of the entity "B" is DNA.']
+
+
+<<65th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('CD95L promoter', 'DNA')
+
+     * before_verification_prediction: ('CD95L promoter', 'DNA')
+
+     * verification result: ['promoter', 'DNA']
+
+     ㄴindex: 316-2
+
+     ㄴcontext: Mutation analysis demonstrated that binding of the inducible factor to the -120 region is crucial for the biological function of the CD95L promoter upon T cell stimulation .
+     ㄴcand_list: ['CD95L', 'CD95L promoter', 'promoter']
+            ㄴ**1th candidate**
+             ㄴcandidate: promoter
+             ㄴknowledge: The semantic type of promoter is DNA. 
+             ㄴcand_exp_pair: ['promoter', "Based on the given knowledge, the semantic type of promoter is DNA. In molecular biology, a promoter is a region of DNA that initiates the transcription of a particular gene. It plays a crucial role in regulating gene expression and is essential for the biological function of genes. Since the semantic type of promoter is DNA and it is specifically associated with the regulation of gene expression, the class of the entity 'promoter' is DNA."]
+
+
+<<66th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('erythroid ALAS precursor protein', 'protein')
+
+     * before_verification_prediction: ('erythroid ALAS precursor protein', 'protein')
+
+     * verification result: ['precursor protein', 'protein']
+
+     ㄴindex: 328-1
+
+     ㄴcontext: It can be deduced that the erythroid ALAS precursor protein has a molecular weight of 64.6 kd , and is similar in size to the previously isolated human housekeeping ALAS precursor of molecular weight 70.6 kd .
+     ㄴcand_list: ['protein', 'erythroid', 'ALAS', 'erythroid ALAS precursor protein', 'precursor protein']
+            ㄴ**1th candidate**
+             ㄴcandidate: precursor protein
+             ㄴknowledge: The semantic type of precursor protein is protein. 
+             ㄴcand_exp_pair: ['precursor protein', 'Based on the given knowledge, the semantic type of precursor protein is \'protein\'. Proteins are large molecules that perform various functions in the body, including serving as precursors for other proteins or as functional molecules themselves. In the given context, the entity "precursor protein" is specifically mentioned in relation to the erythroid ALAS precursor protein, indicating its role as a molecular precursor for a functional protein. Therefore, the class of the entity "precursor protein" is protein.']
+
+
+<<67th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('human housekeeping ALAS precursor', 'protein')
+
+     * before_verification_prediction: ('human housekeeping ALAS precursor', 'protein')
+
+     * verification result: ['ALAS', 'protein']
+
+     ㄴindex: 328-2
+
+     ㄴcontext: It can be deduced that the erythroid ALAS precursor protein has a molecular weight of 64.6 kd , and is similar in size to the previously isolated human housekeeping ALAS precursor of molecular weight 70.6 kd .
+     ㄴcand_list: ['human', 'human housekeeping ALAS precursor', 'ALAS']
+            ㄴ**1th candidate**
+             ㄴcandidate: ALAS
+             ㄴknowledge: The semantic type of ALAS is protein. 
+             ㄴcand_exp_pair: ['ALAS', 'Based on the given knowledge that the semantic type of ALAS is protein, we can determine the class of the entity ALAS. Proteins are large molecules that perform various functions in the body, including acting as enzymes and structural components. In this case, ALAS is specifically mentioned as a precursor protein with a molecular weight, indicating its role as a protein involved in the biosynthesis of heme. Therefore, the class of the entity ALAS is protein.']
+
+
+<<68th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('IL-1', 'protein')
+
+     * before_verification_prediction: ('IL-1', 'protein')
+
+     * verification result: ['IL-1 receptor antagonist', 'protein']
+
+     ㄴindex: 343-5
+
+     ㄴcontext: Pretreatment with TNFalpha diminished , and with IL-10 improved , the ability of dexamethasone to suppress IL-6 secretion in whole-blood cell cultures ( P < 0.01 for both ) and to enhance IL-1 receptor antagonist secretion by U937 cells ( P < 0.05 for both ) .
+     ㄴcand_list: ['IL-1', 'IL-1 receptor', 'IL-1 receptor antagonist']
+            ㄴ**1th candidate**
+             ㄴcandidate: IL-1 receptor antagonist
+             ㄴknowledge: The semantic type of IL-1 receptor antagonist is protein. 
+             ㄴcand_exp_pair: ['IL-1 receptor antagonist', "Based on the given knowledge, the semantic type of IL-1 receptor antagonist is 'protein'. Proteins are large molecules that perform various functions in the body, including acting as receptors, enzymes, and signaling molecules. In this case, IL-1 receptor antagonist is specifically classified as a protein, indicating its role as a molecular antagonist of the IL-1 receptor.\n\nTherefore, the class of the entity IL-1 receptor antagonist is protein."]
+
+
+<<69th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('Jurkat leukemic T-cell line', 'cell_line')
+
+     * before_verification_prediction: ('Jurkat leukemic T-cell line', 'cell_line')
+
+     * verification result: ['T-cell line', 'cell_line']
+
+     ㄴindex: 350-2
+
+     ㄴcontext: Using CD45- or CD3-negative variants of the Jurkat leukemic T-cell line we show that the different biochemical events induced by pervanadate appeared to be dependent on the presence at the cell surface of either CD45 or CD3 .
+     ㄴcand_list: ['T-cell', 'Jurkat', 'Jurkat leukemic T-cell line', 'T-cell line']
+            ㄴ**1th candidate**
+             ㄴcandidate: T-cell line
+             ㄴknowledge: The semantic type of T-cell line is cell_line. 
+             ㄴcand_exp_pair: ['T-cell line', 'Based on the given knowledge, the semantic type of T-cell line is \'cell_line\'. Cell lines are cultured cells derived from either normal or cancerous tissue, and they are commonly used in biomedical research to study cellular behavior and responses. In the given paragraph, the entity "T-cell line" specifically refers to a variant of the Jurkat leukemic T-cell line. Since the semantic type of T-cell line is \'cell_line\' and the entity is described as a variant of a leukemic T-cell line, it aligns with the definition of a cell line. Therefore, the class of the entity T-cell line is cell_line.']
+
+
+<<70th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('General transcription factors', 'protein')
+
+     * before_verification_prediction: ('General transcription factors', 'protein')
+
+     * verification result: ['factors', 'protein']
+
+     ㄴindex: 357-1
+
+     ㄴcontext: General transcription factors are required for accurate initiation of transcription by RNA polymerase II .
+     ㄴcand_list: ['transcription factors', 'General transcription factors', 'factors']
+            ㄴ**1th candidate**
+             ㄴcandidate: factors
+             ㄴknowledge: The semantic type of factors is protein. 
+             ㄴcand_exp_pair: ['factors', "Based on the given knowledge, the semantic type of 'factors' is 'protein'. Proteins are large molecules that perform various functions in the body, including playing a crucial role in transcription as transcription factors. In the given context, 'factors' is mentioned in relation to its requirement for accurate initiation of transcription by RNA polymerase II. Transcription factors are proteins that regulate the transcription of genes by binding to specific DNA sequences. Therefore, considering the semantic type of 'factors' as protein and its role in transcription initiation, the class of the entity 'factors' is protein."]
+
+
+<<71th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('T and B lymphocytes', 'cell_type')
+
+     * before_verification_prediction: ('T and B lymphocytes', 'cell_type')
+
+     * verification result: ['B', 'cell_type']
+
+     ㄴindex: 384-3
+
+     ㄴcontext: Activation of a novel serine/threonine kinase that phosphorylates c-Fos upon stimulation of T and B lymphocytes via antigen and cytokine receptors .
+     ㄴcand_list: ['B lymphocytes', 'lymphocytes', 'T and B lymphocytes', 'B']
+            ㄴ**1th candidate**
+             ㄴcandidate: B
+             ㄴknowledge: The semantic type of B is DNA. 
+             ㄴcand_exp_pair: ['B', 'Based on the given knowledge, the semantic type of B is DNA. However, in the context of the paragraph, "B" is mentioned in relation to the stimulation of T and B lymphocytes via antigen and cytokine receptors. In this context, "B" is likely referring to B lymphocytes, which are a type of white blood cell involved in the immune response. B lymphocytes are not DNA, but rather a type of cell involved in the immune system. Therefore, the class of the entity "B" is cell_type.']
+
+
+<<72th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('cytokine receptors', 'protein')
+
+     * before_verification_prediction: ('cytokine receptors', 'protein')
+
+     * verification result: ['receptors', 'protein']
+
+     ㄴindex: 384-4
+
+     ㄴcontext: Activation of a novel serine/threonine kinase that phosphorylates c-Fos upon stimulation of T and B lymphocytes via antigen and cytokine receptors .
+     ㄴcand_list: ['cytokine', 'cytokine receptors', 'antigen and cytokine receptors', 'receptors']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptors
+             ㄴknowledge: The semantic type of receptors is protein. 
+             ㄴcand_exp_pair: ['receptors', "Based on the given knowledge, the semantic type of receptors is 'protein'. Proteins are large molecules that perform various functions in the body, including acting as receptors for signaling molecules. In the given context, the receptors are mentioned as being stimulated upon activation of T and B lymphocytes via antigen and cytokine receptors. Since the semantic type of receptors is protein and they are specifically mentioned as being stimulated upon activation of lymphocytes, it is evident that the class of the entity 'receptors' is protein."]
+
+
+<<73th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('Fetal and neonatal lymphocytes', 'cell_type')
+
+     * before_verification_prediction: ('Fetal and neonatal lymphocytes', 'cell_type')
+
+     * verification result: ['neonatal', 'cell_type']
+
+     ㄴindex: 397-1
+
+     ㄴcontext: Fetal and neonatal lymphocytes are relatively resistant to activation and cytokine production when stimulated either via their T-cell antigen receptors or lectins .
+     ㄴcand_list: ['lymphocytes', 'Fetal and neonatal lymphocytes', 'neonatal']
+            ㄴ**1th candidate**
+             ㄴcandidate: neonatal
+             ㄴknowledge: The semantic type of neonatal is cell_type. 
+             ㄴcand_exp_pair: ['neonatal', "Based on the given knowledge, the semantic type of neonatal is 'cell_type'. Neonatal refers to cells that are characteristic of the neonatal stage, specifically neonatal lymphocytes in this context. Lymphocytes are a type of white blood cell that plays a key role in the immune system. Since neonatal lymphocytes are specifically mentioned, it indicates a distinct type of lymphocyte associated with the neonatal stage. Therefore, the class of the entity neonatal is cell_type."]
+
+
+<<74th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('T-cell antigen receptors', 'protein')
+
+     * before_verification_prediction: ('T-cell antigen receptors', 'protein')
+
+     * verification result: ['receptors', 'protein']
+
+     ㄴindex: 397-3
+
+     ㄴcontext: Fetal and neonatal lymphocytes are relatively resistant to activation and cytokine production when stimulated either via their T-cell antigen receptors or lectins .
+     ㄴcand_list: ['T-cell', 'antigen', 'T-cell antigen receptors', 'antigen receptors', 'receptors']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptors
+             ㄴknowledge: The semantic type of receptors is protein. 
+             ㄴcand_exp_pair: ['receptors', 'Based on the given knowledge, the semantic type of receptors is \'protein\'. Proteins are large molecules that perform various functions in the body, including acting as receptors for signaling molecules. In the given context, the entity "receptors" is mentioned in relation to T-cell antigen receptors, which are protein receptors that play a crucial role in the immune response. Additionally, the entity "lectins" also interact with specific proteins on the surface of cells. Therefore, considering the semantic type of receptors as protein and the context in which it is mentioned, the class of the entity "receptors" is protein.']
+
+
+<<75th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('nonproliferating B cells', 'cell_type')
+
+     * before_verification_prediction: ('nonproliferating B cells', 'cell_type')
+
+     * verification result: ['B cells', 'cell_type']
+
+     ㄴindex: 400-1
+
+     ㄴcontext: High-level expression in nonproliferating B cells suggests that TCL1 may function in protecting naive preactivated B cells from apoptosis .
+     ㄴcand_list: ['cells', 'nonproliferating B cells', 'B', 'B cells']
+            ㄴ**1th candidate**
+             ㄴcandidate: B cells
+             ㄴknowledge: The semantic type of B cells is cell_type. 
+             ㄴcand_exp_pair: ['B cells', 'Based on the given knowledge, the semantic type of B cells is \'cell_type\'. B cells are a type of white blood cell that plays a crucial role in the immune system by producing antibodies. In the given context, the expression of TCL1 in nonproliferating B cells suggests a potential role in protecting these cells from apoptosis. Since B cells are specifically mentioned as a type of cell involved in immune responses and antibody production, the class of the entity "B cells" is cell_type.']
+
+
+<<76th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('naive preactivated B cells', 'cell_type')
+
+     * before_verification_prediction: ('naive preactivated B cells', 'cell_type')
+
+     * verification result: ['B cells', 'cell_type']
+
+     ㄴindex: 400-3
+
+     ㄴcontext: High-level expression in nonproliferating B cells suggests that TCL1 may function in protecting naive preactivated B cells from apoptosis .
+     ㄴcand_list: ['cells', 'naive preactivated B cells', 'B', 'B cells']
+            ㄴ**1th candidate**
+             ㄴcandidate: B cells
+             ㄴknowledge: The semantic type of B cells is cell_type. 
+             ㄴcand_exp_pair: ['B cells', "Based on the given knowledge, the semantic type of B cells is 'cell_type'. B cells are a type of white blood cell that plays a crucial role in the immune system by producing antibodies. In the given context, B cells are described as nonproliferating and naive preactivated, indicating their role in immune response and antibody production. Therefore, the class of the entity B cells is cell_type."]
+
+
+<<77th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('RANTES promoter region', 'DNA')
+
+     * before_verification_prediction: ('RANTES promoter region', 'DNA')
+
+     * verification result: ['promoter region', 'DNA']
+
+     ㄴindex: 402-2
+
+     ㄴcontext: To investigate the molecular mechanisms of RANTES expression , the RANTES promoter region was analyzed by transient expression and gel-mobility shift assays .
+     ㄴcand_list: ['RANTES', 'RANTES promoter region', 'promoter', 'promoter region']
+            ㄴ**1th candidate**
+             ㄴcandidate: promoter region
+             ㄴknowledge: The semantic type of promoter region is DNA. 
+             ㄴcand_exp_pair: ['promoter region', "Based on the given knowledge, the semantic type of promoter region is DNA. In molecular biology, a promoter region is a DNA sequence that initiates the transcription of a particular gene. It plays a crucial role in gene expression by providing a binding site for RNA polymerase and transcription factors. Since the semantic type of promoter region is DNA and it is specifically associated with the initiation of gene transcription, the class of the entity 'promoter region' is DNA."]
+
+
+<<78th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('hematopoietic cell lineage', 'cell_line')
+
+     * before_verification_prediction: ('hematopoietic cell lineage', 'cell_type')
+
+     * verification result: ['cell lineage', 'cell_line']
+
+     ㄴindex: 403-2
+
+     ㄴcontext: To investigate the role of NF-M in hematopoietic cell lineage commitment , we constructed a conditional form of the protein by fusing it to the hormone binding domain of the human estrogen receptor .
+     ㄴcand_list: ['cell', 'hematopoietic', 'hematopoietic cell lineage', 'cell lineage']
+            ㄴ**1th candidate**
+             ㄴcandidate: cell lineage
+             ㄴknowledge: The semantic type of cell lineage is cell_line. 
+             ㄴcand_exp_pair: ['cell lineage', 'Based on the given knowledge, the semantic type of cell lineage is \'cell_line\'. Cell lines are immortalized cells that are derived from specific tissues or cell types and are commonly used in research to study various biological processes. In the given context, the entity "cell lineage" is mentioned in relation to investigating the role of NF-M in hematopoietic cell lineage commitment. Since cell lineage refers to a specific type of immortalized cell line derived from hematopoietic cells, the class of the entity "cell lineage" is cell_line.']
+
+
+<<79th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('hormone binding domain', 'protein')
+
+     * before_verification_prediction: ('hormone binding domain', 'protein')
+
+     * verification result: ['binding domain', 'protein']
+
+     ㄴindex: 403-3
+
+     ㄴcontext: To investigate the role of NF-M in hematopoietic cell lineage commitment , we constructed a conditional form of the protein by fusing it to the hormone binding domain of the human estrogen receptor .
+     ㄴcand_list: ['hormone binding domain', 'binding domain']
+            ㄴ**1th candidate**
+             ㄴcandidate: binding domain
+             ㄴknowledge: The semantic type of binding domain is protein. 
+             ㄴcand_exp_pair: ['binding domain', "Based on the given knowledge, the semantic type of 'binding domain' is protein. Proteins are large molecules that perform various functions in the body, including acting as structural components, enzymes, receptors, and more. In the given context, 'binding domain' is mentioned in relation to the construction of a conditional form of a protein by fusing it to the hormone binding domain of the human estrogen receptor. This indicates that the 'binding domain' is a structural component of a protein, specifically involved in binding to hormones.\n\nTherefore, based on the semantic type information and the context provided, the class of the entity 'binding domain' is protein."]
+
+
+<<80th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('human estrogen receptor', 'protein')
+
+     * before_verification_prediction: ('human estrogen receptor', 'protein')
+
+     * verification result: ['receptor', 'protein']
+
+     ㄴindex: 403-4
+
+     ㄴcontext: To investigate the role of NF-M in hematopoietic cell lineage commitment , we constructed a conditional form of the protein by fusing it to the hormone binding domain of the human estrogen receptor .
+     ㄴcand_list: ['human', 'estrogen', 'estrogen receptor', 'human estrogen receptor', 'receptor']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptor
+             ㄴknowledge: The semantic type of receptor is protein. 
+             ㄴcand_exp_pair: ['receptor', 'Based on the given knowledge, the semantic type of receptor is \'protein\'. Proteins are large molecules that perform various functions in the body, including acting as receptors for hormones and other signaling molecules. In the given context, the entity "receptor" is specifically mentioned in relation to the construction of a conditional form of the protein by fusing it to the hormone binding domain of the human estrogen receptor. This indicates that the entity "receptor" is being used in the context of a protein involved in hormone binding. Therefore, the class of the entity "receptor" is protein.']
+
+
+<<81th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('EBNA2 responsive cis-element', 'DNA')
+
+     * before_verification_prediction: ('EBNA2 responsive cis-element', 'DNA')
+
+     * verification result: ['cis-element', 'DNA']
+
+     ㄴindex: 407-2
+
+     ㄴcontext: Thus , these experiments demonstrate that EBNA2 interacts with an EBNA2 responsive cis-element of the TP1 promoter
+     ㄴcand_list: ['EBNA2', 'EBNA2 responsive cis-element', 'cis-element']
+            ㄴ**1th candidate**
+             ㄴcandidate: cis-element
+             ㄴknowledge: The semantic type of cis-element is DNA. 
+             ㄴcand_exp_pair: ['cis-element', "Based on the given knowledge that the semantic type of cis-element is DNA, we can determine the class of the entity 'cis-element' as DNA. In molecular biology, a cis-element refers to a specific sequence of DNA that regulates the expression of nearby genes. It plays a crucial role in gene regulation and transcriptional control. Since the semantic type of cis-element is DNA, it aligns with its role as a regulatory DNA sequence. Therefore, the class of the entity cis-element is DNA."]
+
+
+<<82th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('TP1 promoter', 'DNA')
+
+     * before_verification_prediction: ('TP1 promoter', 'DNA')
+
+     * verification result: ['promoter', 'DNA']
+
+     ㄴindex: 407-3
+
+     ㄴcontext: Thus , these experiments demonstrate that EBNA2 interacts with an EBNA2 responsive cis-element of the TP1 promoter
+     ㄴcand_list: ['TP1', 'TP1 promoter', 'promoter']
+            ㄴ**1th candidate**
+             ㄴcandidate: promoter
+             ㄴknowledge: The semantic type of promoter is DNA. 
+             ㄴcand_exp_pair: ['promoter', 'Based on the given knowledge, the semantic type of promoter is DNA. In molecular biology, a promoter is a region of DNA that initiates the transcription of a particular gene. It plays a crucial role in gene expression by providing a binding site for RNA polymerase and transcription factors. Since promoters are specific DNA sequences involved in gene regulation, the class of the entity "promoter" is DNA.']
+
+
+<<83th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('T-cell receptor complex', 'protein')
+
+     * before_verification_prediction: ('T-cell receptor complex', 'protein')
+
+     * verification result: ['complex', 'protein']
+
+     ㄴindex: 408-3
+
+     ㄴcontext: Further evidence suggests that Nef inhibits NF-kappa B induction by interfering with a signal derived from the T-cell receptor complex .
+     ㄴcand_list: ['T-cell', 'T-cell receptor', 'T-cell receptor complex', 'receptor', 'receptor complex', 'complex']
+            ㄴ**1th candidate**
+             ㄴcandidate: complex
+             ㄴknowledge: The semantic type of complex is protein. 
+             ㄴcand_exp_pair: ['complex', "Based on the given knowledge, the semantic type of the entity 'complex' is protein. In the context of the paragraph, the term 'complex' is mentioned in relation to the T-cell receptor complex, which is a protein complex involved in signaling processes in T-cells. Protein complexes are formed by the association of multiple proteins to carry out specific functions within the cell. In this case, the T-cell receptor complex is a crucial component of T-cell signaling and immune responses, indicating its classification as a protein complex. Therefore, the class of the entity 'complex' is protein."]
+
+
+<<84th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('proximal GC box', 'DNA')
+
+     * before_verification_prediction: ('proximal GC box', 'DNA')
+
+     * verification result: ['GC box', 'DNA']
+
+     ㄴindex: 438-3
+
+     ㄴcontext: To confirm the importance of the three cis-acting elements in the perforin gene expression , point mutation was introduced again to each proximal GC box , EBS , and GT box of PFP5a .
+     ㄴcand_list: ['proximal GC box', 'GC', 'GC box']
+            ㄴ**1th candidate**
+             ㄴcandidate: GC box
+             ㄴknowledge: The semantic type of GC box is DNA. 
+             ㄴcand_exp_pair: ['GC box', 'Based on the given knowledge, the semantic type of GC box is DNA. In molecular biology, a GC box refers to a specific DNA sequence motif that is involved in the regulation of gene expression. GC boxes are typically found in the promoter regions of genes and are recognized by transcription factors. Since GC boxes are specific DNA sequence motifs involved in gene regulation, the class of the entity GC box is DNA.']
+
+
+<<85th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('interleukin 2 receptor', 'protein')
+
+     * before_verification_prediction: ('interleukin 2 receptor or T-cell receptor genes', 'DNA')
+
+     * verification result: ['receptor', 'protein']
+
+     ㄴindex: 440-1
+
+     ㄴcontext: This leads to significantly lower transcription enhancement by sites derived from the interleukin 2 receptor or T-cell receptor genes in S194 cells .
+     ㄴcand_list: ['interleukin', 'interleukin 2', 'interleukin 2 receptor', 'T-cell', 'T-cell receptor', 'T-cell receptor genes', 'genes', 'receptor']
+            ㄴ**1th candidate**
+             ㄴcandidate: receptor
+             ㄴknowledge: The semantic type of receptor is protein. 
+             ㄴcand_exp_pair: ['receptor', 'Based on the given knowledge, the semantic type of receptor is protein. Proteins are large molecules that perform various functions in the body, including acting as receptors for hormones and other signaling molecules. In the given context, the entity "receptor" is mentioned in relation to the interleukin 2 receptor and T-cell receptor genes. Both interleukin 2 receptor and T-cell receptor genes encode proteins that act as receptors on the surface of cells, specifically for signaling molecules involved in immune responses. Therefore, considering the semantic type of receptor as protein and its role in cellular signaling, the class of the entity "receptor" is protein.']
+
+
+<<86th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('peripheral blood mononuclear cells', 'cell_type')
+
+     * before_verification_prediction: ('peripheral blood mononuclear cells', 'cell_type')
+
+     * verification result: ['mononuclear cells', 'cell_type']
+
+     ㄴindex: 450-2
+
+     ㄴcontext: Effects of diesel organic extracts on chemokine production by peripheral blood mononuclear cells .
+     ㄴcand_list: ['blood', 'peripheral blood mononuclear cells', 'cells', 'blood mononuclear cells', 'mononuclear', 'mononuclear cells']
+            ㄴ**1th candidate**
+             ㄴcandidate: mononuclear cells
+             ㄴknowledge: The semantic type of mononuclear cells is cell_type. 
+             ㄴcand_exp_pair: ['mononuclear cells', "Based on the given knowledge, the semantic type of mononuclear cells is 'cell_type'. Mononuclear cells are a type of white blood cell characterized by a single, round nucleus. Therefore, the class of the entity mononuclear cells is cell_type."]
+
+
+<<87th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('T-cell- and B-cell-specific transcription factors', 'protein')
+
+     * before_verification_prediction: ('T-cell- and B-cell-specific transcription factors', 'protein')
+
+     * verification result: ['factors', 'protein']
+
+     ㄴindex: 458-1
+
+     ㄴcontext: Absence of T-cell- and B-cell-specific transcription factors TCF-1 , GATA-3 , and BSAP in Hodgkin 's Reed-Sternberg cells .
+     ㄴcand_list: ['transcription factors', 'T-cell- and B-cell-specific transcription factors', 'factors']
+            ㄴ**1th candidate**
+             ㄴcandidate: factors
+             ㄴknowledge: The semantic type of factors is protein. 
+             ㄴcand_exp_pair: ['factors', 'Based on the given knowledge, the semantic type of the entity "factors" is protein. Proteins are large molecules that perform various functions in the body, including acting as transcription factors that regulate gene expression. In the given context, the entity "factors" is specifically mentioned in relation to T-cell- and B-cell-specific transcription factors TCF-1, GATA-3, and BSAP. These transcription factors are known to be proteins that play crucial roles in the regulation of gene expression in immune cells. Therefore, based on the semantic type information and the context provided, the class of the entity "factors" is protein.']
+
+
+<<88th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('AP-1 complexes', 'protein')
+
+     * before_verification_prediction: ('AP-1 complexes', 'protein')
+
+     * verification result: ['complexes', 'protein']
+
+     ㄴindex: 478-2
+
+     ㄴcontext: Moreover , electrophoretic mobility shift assays demonstrated that CMV induced the formation of NF-kappaB and AP-1 complexes .
+     ㄴcand_list: ['AP-1', 'AP-1 complexes', 'complexes']
+            ㄴ**1th candidate**
+             ㄴcandidate: complexes
+             ㄴknowledge: The semantic type of complexes is protein. 
+             ㄴcand_exp_pair: ['complexes', "Based on the given knowledge, the semantic type of complexes is 'protein'. In the context of the paragraph, complexes are mentioned in relation to the formation of NF-kappaB and AP-1 complexes induced by CMV. NF-kappaB and AP-1 are transcription factors that are known to form complexes with other proteins to regulate gene expression. Since the complexes mentioned here are involved in transcriptional regulation, it is likely that they consist of protein components. Therefore, the class of the entity complexes is protein."]
+
+
+<<89th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('inflammatory mediators', 'protein')
+
+     * before_verification_prediction: ('inflammatory mediators', 'protein')
+
+     * verification result: ['mediators', 'protein']
+
+     ㄴindex: 479-1
+
+     ㄴcontext: Lipopolysaccharide is one of the most potent trigger substances for monocytes and macrophages causing secretion of inflammatory mediators such as tumor necrosis factor and interleukin-1 .
+     ㄴcand_list: ['inflammatory mediators', 'mediators']
+            ㄴ**1th candidate**
+             ㄴcandidate: mediators
+             ㄴknowledge: The semantic type of mediators is protein. 
+             ㄴcand_exp_pair: ['mediators', 'Based on the given knowledge that the semantic type of mediators is protein, we can determine the class of the entity "mediators" as protein. Proteins are large molecules that perform various functions in the body, including acting as signaling molecules and mediators of biological processes. In the given context, mediators are described as inflammatory signaling molecules such as tumor necrosis factor and interleukin-1, which aligns with the role of proteins as signaling molecules in immune responses. Therefore, the class of the entity "mediators" is protein.']
+
+
+<<90th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('T-cell mitogens ,', 'protein')
+
+     * before_verification_prediction: ('T-cell mitogens', 'protein')
+
+     * verification result: ['mitogens', 'protein']
+
+     ㄴindex: 481-2
+
+     ㄴcontext: This cytoplasmic inhibitor is rapidly phosphorylated and degraded in response to a diverse set of NF-kappa B-inducing agents , including T-cell mitogens , proinflammatory cytokines , and viral transactivators such as the Tax protein of human T-cell leukemia virus type 1 .
+     ㄴcand_list: ['T-cell', 'T-cell mitogens', 'T-cell mitogens ,', 'mitogens']
+            ㄴ**1th candidate**
+             ㄴcandidate: mitogens
+             ㄴknowledge: The semantic type of mitogens is protein. 
+             ㄴcand_exp_pair: ['mitogens', 'Based on the given knowledge that the semantic type of mitogens is protein, we can determine the class of the entity "mitogens" as protein. Mitogens are substances that induce cell division, and they are often proteins or peptides that stimulate cell proliferation. In the given context, mitogens are mentioned in relation to T-cell activation, which aligns with their role as proteins that induce cell division. Therefore, the class of the entity mitogens is protein.']
+
+
+<<91th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('viral transactivators', 'protein')
+
+     * before_verification_prediction: ('viral transactivators', 'protein')
+
+     * verification result: ['transactivators', 'protein']
+
+     ㄴindex: 481-4
+
+     ㄴcontext: This cytoplasmic inhibitor is rapidly phosphorylated and degraded in response to a diverse set of NF-kappa B-inducing agents , including T-cell mitogens , proinflammatory cytokines , and viral transactivators such as the Tax protein of human T-cell leukemia virus type 1 .
+     ㄴcand_list: ['viral transactivators', 'transactivators']
+            ㄴ**1th candidate**
+             ㄴcandidate: transactivators
+             ㄴknowledge: The semantic type of transactivators is protein. 
+             ㄴcand_exp_pair: ['transactivators', "Based on the given knowledge, the semantic type of transactivators is 'protein'. Proteins are large molecules that perform various functions in the body, including acting as regulators of gene expression. In the given context, transactivators are mentioned as viral proteins that can induce the activation of NF-kappa B. This aligns with the role of transactivators as proteins that regulate gene expression. Therefore, the class of the entity transactivators is protein."]
+
+
+<<92th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('Tax protein', 'protein')
+
+     * before_verification_prediction: ('Tax protein', 'protein')
+
+     * verification result: ['protein', 'protein']
+
+     ㄴindex: 481-5
+
+     ㄴcontext: This cytoplasmic inhibitor is rapidly phosphorylated and degraded in response to a diverse set of NF-kappa B-inducing agents , including T-cell mitogens , proinflammatory cytokines , and viral transactivators such as the Tax protein of human T-cell leukemia virus type 1 .
+     ㄴcand_list: ['Tax', 'Tax protein', 'protein']
+            ㄴ**1th candidate**
+             ㄴcandidate: protein
+             ㄴknowledge: The definition of protein is ['Linear POLYPEPTIDES that are synthesized on RIBOSOMES and may be further modified, crosslinked, cleaved, or assembled into complex proteins with several subunits. The specific sequence of AMINO ACIDS determines the shape the polypeptide will take, during PROTEIN FOLDING, and the function of the protein.'].  The semantic type of protein is ['Amino Acid, Peptide, or Protein', 'Biologically Active Substance'].  
+             ㄴcand_exp_pair: ['protein', 'Based on the given knowledge, the definition of protein is \'Linear POLYPEPTIDES that are synthesized on RIBOSOMES and may be further modified, crosslinked, cleaved, or assembled into complex proteins with several subunits.\' This aligns with the semantic type of protein as \'Amino Acid, Peptide, or Protein\' and \'Biologically Active Substance\'. Proteins are large molecules that perform various functions in the body, including acting as inhibitors, receptors, and signaling molecules. In the given context, the entity "protein" is described as a cytoplasmic inhibitor that is rapidly phosphorylated and degraded in response to various stimuli, including T-cell mitogens, proinflammatory cytokines, and viral transactivators. This description aligns with the role of proteins as functional molecules involved in cellular signaling and regulation. Therefore, the class of the entity "protein" is protein.']
+
+
+<<93th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('EBV latent genes', 'DNA')
+
+     * before_verification_prediction: ('EBV latent genes', 'DNA')
+
+     * verification result: ['latent genes', 'DNA']
+
+     ㄴindex: 485-1
+
+     ㄴcontext: In studies initiated to evaluate relationships between EBV latent genes and p53 , p53 levels were found to increase approximately 10-fold 4 to 5 days after EBV infection of purified resting human B cells ; the induced p53 was transcriptionally active .
+     ㄴcand_list: ['EBV', 'genes', 'EBV latent genes', 'latent genes']
+            ㄴ**1th candidate**
+             ㄴcandidate: latent genes
+             ㄴknowledge: The semantic type of latent genes is DNA. 
+             ㄴcand_exp_pair: ['latent genes', "Based on the given knowledge that the semantic type of latent genes is DNA, we can determine the class of the entity 'latent genes' as DNA. In the context of the paragraph, the entity 'latent genes' is specifically associated with EBV (Epstein-Barr virus) latent genes, which are known to be composed of DNA. Therefore, the class of the entity 'latent genes' is DNA."]
+
+
+<<94th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('resting human B cells', 'cell_type')
+
+     * before_verification_prediction: ('purified resting human B cells', 'cell_type')
+
+     * verification result: ['B cells', 'cell_type']
+
+     ㄴindex: 485-4
+
+     ㄴcontext: In studies initiated to evaluate relationships between EBV latent genes and p53 , p53 levels were found to increase approximately 10-fold 4 to 5 days after EBV infection of purified resting human B cells ; the induced p53 was transcriptionally active .
+     ㄴcand_list: ['human', 'cells', 'human B cells', 'resting human B cells', 'B', 'B cells']
+            ㄴ**1th candidate**
+             ㄴcandidate: B cells
+             ㄴknowledge: The semantic type of B cells is cell_type. 
+             ㄴcand_exp_pair: ['B cells', "Based on the given knowledge, the semantic type of B cells is 'cell_type'. B cells are a type of white blood cell involved in the immune response, specifically in the production of antibodies. In the given paragraph, B cells are mentioned as the target of EBV infection and the subsequent increase in p53 levels. This aligns with the role of B cells as part of the immune system's response to viral infections. Therefore, the class of the entity B cells is cell_type."]
+
+
+<<95th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('viral protease', 'protein')
+
+     * before_verification_prediction: ('viral protease', 'protein')
+
+     * verification result: ['protease', 'protein']
+
+     ㄴindex: 488-2
+
+     ㄴcontext: In contrast , a high level of bcl-2 protects cells in vitro and in vivo from the viral protease and prevents cell death following HIV infection of human lymphocytes , while reducing the yields of viral structural proteins , infectivity , and tumor necrosis factor alpha .
+     ㄴcand_list: ['viral protease', 'protease']
+            ㄴ**1th candidate**
+             ㄴcandidate: protease
+             ㄴknowledge: The semantic type of protease is protein. 
+             ㄴcand_exp_pair: ['protease', "Based on the given knowledge, the semantic type of protease is 'protein'. Proteases are enzymes that catalyze the breakdown of proteins into smaller peptides or amino acids. In the given context, the entity 'protease' is mentioned in relation to its interaction with viral proteins and its role in HIV infection. Since proteases are enzymes that specifically act on proteins, the class of the entity 'protease' is protein."]
+
+
+<<96th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('tumor necrosis factor alpha', 'protein')
+
+     * before_verification_prediction: ('tumor necrosis factor alpha', 'protein')
+
+     * verification result: ['alpha', 'protein']
+
+     ㄴindex: 488-5
+
+     ㄴcontext: In contrast , a high level of bcl-2 protects cells in vitro and in vivo from the viral protease and prevents cell death following HIV infection of human lymphocytes , while reducing the yields of viral structural proteins , infectivity , and tumor necrosis factor alpha .
+     ㄴcand_list: ['tumor', 'tumor necrosis factor', 'necrosis', 'tumor necrosis factor alpha', 'alpha']
+            ㄴ**1th candidate**
+             ㄴcandidate: alpha
+             ㄴknowledge: The semantic type of alpha is protein. 
+             ㄴcand_exp_pair: ['alpha', "Based on the given knowledge, the semantic type of alpha is 'protein'. Proteins are large molecules that perform various functions in the body, including structural and regulatory roles. In the given context, alpha is mentioned in relation to viral protease, cell death following HIV infection, and the yields of viral structural proteins. This indicates that alpha is likely a component or a type of protein involved in the viral infection process. Therefore, the class of the entity alpha is protein."]
+
+
+<<97th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('AP-1', 'protein')
+
+     * before_verification_prediction: ('AP-1 complex', 'protein')
+
+     * verification result: ['complex', 'protein']
+
+     ㄴindex: 491-1
+
+     ㄴcontext: The AP-1 complex consists of distinct protein heterodimers encoded by the proto-oncogene c-fos and c-jun mRNA whose gene expression can be induced by TPA , cyclic AMP and growth factors .
+     ㄴcand_list: ['AP-1', 'AP-1 complex', 'complex']
+            ㄴ**1th candidate**
+             ㄴcandidate: complex
+             ㄴknowledge: The semantic type of complex is protein. 
+             ㄴcand_exp_pair: ['complex', "Based on the given knowledge, the semantic type of the entity 'complex' is 'protein'. Proteins are large molecules that perform various functions in the body, including forming complexes with other proteins to carry out specific cellular processes. In the given context, the AP-1 complex is described as consisting of distinct protein heterodimers encoded by the proto-oncogenes c-fos and c-jun mRNA. This indicates that the AP-1 complex is composed of protein subunits, aligning with the semantic type of 'complex' as protein. Therefore, the class of the entity 'complex' is protein."]
+
+
+<<98th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('protein heterodimers', 'protein')
+
+     * before_verification_prediction: ('protein heterodimers', 'protein')
+
+     * verification result: ['heterodimers', 'protein']
+
+     ㄴindex: 491-2
+
+     ㄴcontext: The AP-1 complex consists of distinct protein heterodimers encoded by the proto-oncogene c-fos and c-jun mRNA whose gene expression can be induced by TPA , cyclic AMP and growth factors .
+     ㄴcand_list: ['protein', 'protein heterodimers', 'heterodimers']
+            ㄴ**1th candidate**
+             ㄴcandidate: heterodimers
+             ㄴknowledge: The semantic type of heterodimers is protein. 
+             ㄴcand_exp_pair: ['heterodimers', "Based on the given knowledge, the semantic type of heterodimers is 'protein'. Proteins are large molecules that perform various functions in the body, including forming complexes and carrying out specific biological activities. Heterodimers specifically refer to complexes composed of two different protein subunits. In the given paragraph, the AP-1 complex is described as consisting of distinct protein heterodimers encoded by the proto-oncogenes c-fos and c-jun mRNA. This indicates that the entity 'heterodimers' is a type of protein complex, formed by the interaction of specific protein subunits. Therefore, the class of the entity 'heterodimers' is protein."]
+
+
+<<99th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('c-jun mRNA', 'RNA')
+
+     * before_verification_prediction: ('c-jun mRNA', 'RNA')
+
+     * verification result: ['c-fos and c-jun mRNA', 'RNA']
+
+     ㄴindex: 491-4
+
+     ㄴcontext: The AP-1 complex consists of distinct protein heterodimers encoded by the proto-oncogene c-fos and c-jun mRNA whose gene expression can be induced by TPA , cyclic AMP and growth factors .
+     ㄴcand_list: ['mRNA', 'c-jun', 'c-jun mRNA', 'c-fos and c-jun mRNA']
+            ㄴ**1th candidate**
+             ㄴcandidate: c-fos and c-jun mRNA
+             ㄴknowledge: The semantic type of c-fos and c-jun mRNA is RNA. 
+             ㄴcand_exp_pair: ['c-fos and c-jun mRNA', 'Based on the given knowledge, the semantic type of c-fos and c-jun mRNA is RNA. RNA, or ribonucleic acid, is a molecule that plays a crucial role in various cellular processes, including gene expression and protein synthesis. In the given paragraph, c-fos and c-jun mRNA are mentioned as molecules whose gene expression can be induced by TPA, cyclic AMP, and growth factors. This aligns with the role of RNA in gene expression and regulation.\n\nTherefore, the class of the entity c-fos and c-jun mRNA is RNA.']
+
+
+<<100th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('growth factors', 'protein')
+
+     * before_verification_prediction: ('growth factors', 'protein')
+
+     * verification result: ['factors', 'protein']
+
+     ㄴindex: 491-5
+
+     ㄴcontext: The AP-1 complex consists of distinct protein heterodimers encoded by the proto-oncogene c-fos and c-jun mRNA whose gene expression can be induced by TPA , cyclic AMP and growth factors .
+     ㄴcand_list: ['growth', 'growth factors', 'factors']
+            ㄴ**1th candidate**
+             ㄴcandidate: factors
+             ㄴknowledge: The semantic type of factors is protein. 
+             ㄴcand_exp_pair: ['factors', "Based on the given knowledge, the semantic type of factors is 'protein'. Proteins are large molecules that perform various functions in the body, including being involved in complex formations and gene expression regulation. In the given context, the entity 'factors' is mentioned in relation to gene expression induction by TPA, cyclic AMP, and growth factors. Since the semantic type of factors is protein and it is involved in gene expression regulation, it aligns with the role of proteins in gene expression processes. Therefore, the class of the entity 'factors' is protein."]
+
+
+<<101th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('HIV-1 long terminal repeat promoter', 'DNA')
+
+     * before_verification_prediction: ('HIV-1 long terminal repeat promoter', 'DNA')
+
+     * verification result: ['promoter', 'DNA']
+
+     ㄴindex: 494-4
+
+     ㄴcontext: The ability of ascorbate to enhance cytoplasmic inhibitory IkBalpha protein degradation correlates completely with its capacity to induce NF-kappaB binding to DNA and to potentiate NF-kappaB -mediated transactivation of the HIV-1 long terminal repeat promoter in TNF-alpha-stimulated Jurkat cells but not in cells stimulated with PMA plus ionomycin .
+     ㄴcand_list: ['HIV-1', 'long terminal repeat', 'terminal repeat', 'HIV-1 long terminal repeat', 'HIV-1 long terminal repeat promoter', 'promoter']
+            ㄴ**1th candidate**
+             ㄴcandidate: promoter
+             ㄴknowledge: The semantic type of promoter is DNA. 
+             ㄴcand_exp_pair: ['promoter', 'Based on the given knowledge, the semantic type of promoter is DNA. In molecular biology, a promoter is a region of DNA that initiates the transcription of a particular gene. It plays a crucial role in gene expression and regulation. Since the semantic type of promoter is DNA, it is clear that the entity "promoter" is associated with DNA. Therefore, the class of the entity "promoter" is DNA.']
+
+
+<<102th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('human peripheral blood mononuclear cells', 'cell_type')
+
+     * before_verification_prediction: ('human peripheral blood mononuclear cells', 'cell_type')
+
+     * verification result: ['mononuclear cells', 'cell_type']
+
+     ㄴindex: 499-2
+
+     ㄴcontext: Regulation of IL-6 synthesis in human peripheral blood mononuclear cells by C3a and C3a ( desArg ) .
+     ㄴcand_list: ['human', 'blood', 'peripheral blood mononuclear cells', 'cells', 'human peripheral', 'blood mononuclear cells', 'human peripheral blood mononuclear cells', 'mononuclear', 'mononuclear cells']
+            ㄴ**1th candidate**
+             ㄴcandidate: mononuclear cells
+             ㄴknowledge: The semantic type of mononuclear cells is cell_type. 
+             ㄴcand_exp_pair: ['mononuclear cells', "Based on the given knowledge, the semantic type of mononuclear cells is 'cell_type'. Mononuclear cells are a type of white blood cell with a single, round nucleus. Therefore, the class of the entity 'mononuclear cells' is cell_type."]
+
+
+<<103th error case of after_ver_FP_span_idx>>
+
+     * true entity&label: ('C3a ( desArg )', 'protein')
+
+     * before_verification_prediction: ('C3a ( desArg )', 'protein')
+
+     * verification result: ['C3a (desArg)', 'protein']
+
+     ㄴindex: 499-4
+
+     ㄴcontext: Regulation of IL-6 synthesis in human peripheral blood mononuclear cells by C3a and C3a ( desArg ) .
+     ㄴcand_list: ['C3a', 'C3a ( desArg )']
+            ㄴ**1th candidate**
+             ㄴcandidate: C3a ( desArg )
+             ㄴknowledge: The semantic type of C3a ( desArg ) is protein. 
+             ㄴcand_exp_pair: ['C3a ( desArg )', 'Based on the given knowledge that the semantic type of C3a (desArg) is protein, we can determine the class of the entity. Proteins are large molecules that perform various functions in the body. In this case, C3a (desArg) is classified as a protein, indicating its nature as a protein molecule. Therefore, the class of the entity C3a (desArg) is protein.']
+
